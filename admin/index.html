@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>Marquee · Featured Lists</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">✦</span>
+      <div>
+        <h1>Featured Lists</h1>
+        <p id="status" class="status" role="status" aria-live="polite">Loading…</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="viewJson" class="ghost" type="button">JSON</button>
+      <button id="openSettings" class="ghost" type="button">Settings</button>
+      <button id="save" class="primary" type="button" disabled>Publish</button>
+    </div>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <main class="layout">
+    <aside class="sidebar" aria-label="Lists">
+      <ol id="lists" class="lists"></ol>
+      <button id="addList" class="add" type="button">＋ New list</button>
+    </aside>
+
+    <section id="editor" class="editor" aria-live="polite">
+      <div class="empty">Select a list, or create a new one.</div>
+    </section>
+  </main>
+
+  <dialog id="settings">
+    <form method="dialog" class="dialog-body">
+      <h2>Settings</h2>
+      <p class="hint">Stored only in this browser. Nothing is sent anywhere except GitHub and TMDB.</p>
+
+      <label>GitHub token
+        <input id="githubToken" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+        <small>Fine-grained token with <b>Contents: Read and write</b> on this repo only.</small>
+      </label>
+      <div class="row">
+        <label>Repository <input id="repo" spellcheck="false" placeholder="owner/marquee-content"></label>
+        <label class="narrow">Branch <input id="branch" spellcheck="false" placeholder="main"></label>
+      </div>
+      <label>File <input id="path" spellcheck="false" placeholder="featured.json"></label>
+      <label>TMDB read access token
+        <input id="tmdbToken" type="password" autocomplete="off" spellcheck="false" placeholder="eyJ…">
+        <small>Used for search and posters.</small>
+      </label>
+
+      <div class="dialog-actions">
+        <button value="cancel" class="ghost">Cancel</button>
+        <button id="saveSettings" value="ok" class="primary">Save &amp; Reload</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="jsonDialog">
+    <div class="dialog-body wide">
+      <h2>featured.json</h2>
+      <pre id="jsonPreview"></pre>
+      <div class="dialog-actions">
+        <button id="copyJson" class="ghost" type="button">Copy</button>
+        <button class="primary" type="button" onclick="this.closest('dialog').close()">Done</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

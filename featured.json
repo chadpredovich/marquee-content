@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lists": [
+    {
+      "id": "road-to-doomsday",
+      "title": "Road to Doomsday",
+      "subtitle": "The Avengers saga so far",
+      "startDate": "2026-11-15",
+      "endDate": "2026-12-31",
+      "countdownTo": { "kind": "movie", "tmdbID": 1003596, "title": "Avengers: Doomsday" },
+      "items": [
+        { "kind": "movie", "tmdbID": 1726, "title": "Iron Man" },
+        { "kind": "movie", "tmdbID": 24428, "title": "The Avengers" },
+        { "kind": "movie", "tmdbID": 99861, "title": "Avengers: Age of Ultron" },
+        { "kind": "movie", "tmdbID": 271110, "title": "Captain America: Civil War" },
+        { "kind": "movie", "tmdbID": 299536, "title": "Avengers: Infinity War" },
+        { "kind": "movie", "tmdbID": 299534, "title": "Avengers: Endgame" },
+        { "kind": "movie", "tmdbID": 986056, "title": "Thunderbolts*" },
+        { "kind": "movie", "tmdbID": 617126, "title": "The Fantastic 4: First Steps" },
+        { "kind": "movie", "tmdbID": 1003596, "title": "Avengers: Doomsday" }
+      ]
+    }
+  ]
+}
