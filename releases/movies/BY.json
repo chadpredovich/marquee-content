@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "country": "BY",
   "releases": [
-    {"id":1780407,"date":"2026-11-13","type":"digital","note":"Apple TV"},
-    {"id":1050981,"date":"2026-11-13","type":"digital","note":"Apple TV"},
-    {"id":1315772,"date":"2026-11-19","type":"theatrical"},
-    {"id":1280115,"date":"2026-11-25","type":"digital","note":"Apple TV"},
-    {"id":1801852,"date":"2026-12-04","type":"digital","note":"Apple TV"},
-    {"id":1213227,"date":"2026-12-04","type":"theatrical"}
+    {"id":1780407,"date":"2026-11-13","type":"digital","kind":"streaming","note":"Apple TV"},
+    {"id":1050981,"date":"2026-11-13","type":"digital","kind":"streaming","note":"Apple TV"},
+    {"id":1315772,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
+    {"id":1280115,"date":"2026-11-25","type":"digital","kind":"streaming","note":"Apple TV"},
+    {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","note":"Apple TV"},
+    {"id":1213227,"date":"2026-12-04","type":"theatrical","kind":"theatrical"}
   ]
 }

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "country": "PA",
   "releases": [
-    {"id":1616687,"date":"2026-11-12","type":"digital","note":"Netflix"},
-    {"id":1780407,"date":"2026-11-12","type":"digital","note":"Apple TV"},
-    {"id":1050981,"date":"2026-11-12","type":"digital","note":"Apple TV"},
-    {"id":1280115,"date":"2026-11-24","type":"digital","note":"Apple TV"},
-    {"id":1078446,"date":"2026-12-03","type":"theatrical"},
-    {"id":1801852,"date":"2026-12-03","type":"digital","note":"Apple TV"},
-    {"id":1170608,"date":"2026-12-17","type":"theatrical"},
-    {"id":940009,"date":"2026-12-18","type":"digital","note":"Netflix"},
-    {"id":1421903,"date":"2027-01-07","type":"theatrical"},
-    {"id":1532610,"date":"2027-01-08","type":"digital","note":"Netflix"},
-    {"id":1480503,"date":"2027-02-25","type":"theatrical"},
-    {"id":1297467,"date":"2027-03-11","type":"theatrical"}
+    {"id":1616687,"date":"2026-11-12","type":"digital","kind":"streaming","note":"Netflix"},
+    {"id":1780407,"date":"2026-11-12","type":"digital","kind":"streaming","note":"Apple TV"},
+    {"id":1050981,"date":"2026-11-12","type":"digital","kind":"streaming","note":"Apple TV"},
+    {"id":1280115,"date":"2026-11-24","type":"digital","kind":"streaming","note":"Apple TV"},
+    {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
+    {"id":1801852,"date":"2026-12-03","type":"digital","kind":"streaming","note":"Apple TV"},
+    {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical"},
+    {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"},
+    {"id":1421903,"date":"2027-01-07","type":"theatrical","kind":"theatrical"},
+    {"id":1532610,"date":"2027-01-08","type":"digital","kind":"streaming","note":"Netflix"},
+    {"id":1480503,"date":"2027-02-25","type":"theatrical","kind":"theatrical"},
+    {"id":1297467,"date":"2027-03-11","type":"theatrical","kind":"theatrical"}
   ]
 }

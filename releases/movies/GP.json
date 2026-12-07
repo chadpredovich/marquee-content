@@ -2,6 +2,6 @@
   "schemaVersion": 1,
   "country": "GP",
   "releases": [
-    {"id":1616687,"date":"2026-11-12","type":"digital","note":"Netflix"}
+    {"id":1616687,"date":"2026-11-12","type":"digital","kind":"streaming","note":"Netflix"}
   ]
 }

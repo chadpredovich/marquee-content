@@ -6,8 +6,17 @@
 // Writes (relative to the repo root):
 //   releases/index.json     countries, title counts, window, generatedAt
 //   releases/movies.json    id → title, poster, etc. for every movie referenced
-//   releases/movies/XX.json one file per country: [{ id, date, type, … }]
+//   releases/movies/XX.json one file per country: [{ id, date, type, kind, … }]
 //   releases/tv.json        upcoming episodes / season premieres (TV has no per-country dates)
+//
+// Each movie release gets a `kind` that says which of the app's two lists it
+// belongs on (releases that fit neither are left out):
+//   In Theaters: "limited" (a limited run before any wide release), "theatrical"
+//                (the first wide release) or "rerelease" (back in theaters a year
+//                or more after its first run)
+//   Streaming:   "streaming" (a digital release with no earlier theatrical
+//                release there: a streaming original) or "rent" (on digital
+//                stores within six months of its theatrical run)
 //
 // Only index.json carries generatedAt, so the other files change in git
 // only when their data does. Needs Node 18+ (global fetch). No dependencies.
@@ -28,6 +37,10 @@ const config = {
   // so keep this modest; raise it if the files get too big.
   minMoviePopularity: num(process.env.MIN_MOVIE_POPULARITY, 1),
   minTVPopularity: num(process.env.MIN_TV_POPULARITY, 5),
+  // Digital releases have a long tail of tiny titles; theatrical ones keep
+  // only the floor above, so anything opening in theaters is listed.
+  minStreamingPopularity: num(process.env.MIN_STREAMING_POPULARITY, 5),
+  minRentPopularity: num(process.env.MIN_RENT_POPULARITY, 10),
   // Cap on discover pages per month-long slice (TMDB allows 500).
   maxPages: int(process.env.MAX_PAGES, 500),
   concurrency: int(process.env.CONCURRENCY, 20),
@@ -136,10 +149,13 @@ async function buildMovies(from, to) {
     if (!data) return;
     let used = false;
     for (const country of data.results ?? []) {
-      for (const rd of country.release_dates ?? []) {
+      const all = country.release_dates ?? [];
+      for (const rd of all) {
         const date = rd.release_date?.slice(0, 10);
         if (!date || date < from || date > to) continue;
-        const entry = { id: movie.id, date, type: RELEASE_TYPES[rd.type] ?? String(rd.type) };
+        const kind = releaseKind(rd, date, all, movie.popularity);
+        if (!kind) continue;
+        const entry = { id: movie.id, date, type: RELEASE_TYPES[rd.type] ?? String(rd.type), kind };
         if (rd.certification) entry.certification = rd.certification;
         if (rd.note) entry.note = rd.note;
         entry._popularity = movie.popularity;
@@ -160,10 +176,10 @@ async function buildMovies(from, to) {
   });
 
   for (const [code, entries] of perCountry) {
-    // One row per (movie, date, type); TMDB sometimes repeats them with different notes.
+    // One row per (movie, kind); TMDB sometimes repeats them with different notes.
     const seen = new Set();
     const unique = entries.filter((e) => {
-      const key = `${e.id}|${e.date}|${e.type}`;
+      const key = `${e.id}|${e.kind}`;
       return seen.has(key) ? false : seen.add(key);
     });
     unique.sort((a, b) => a.date.localeCompare(b.date) || b._popularity - a._popularity || a.id - b.id);
@@ -171,6 +187,36 @@ async function buildMovies(from, to) {
     perCountry.set(code, unique);
   }
   return { perCountry, movies };
+}
+
+/**
+ * Which list a release belongs on, judged against every release the movie has
+ * in that country (not just those in the window), or null for neither.
+ */
+function releaseKind(rd, date, all, popularity) {
+  const dates = (types) => all.filter((r) => types.includes(r.type)).map((r) => r.release_date.slice(0, 10)).sort();
+  const theatrical = dates([2, 3]);
+  const firstTheatrical = theatrical[0];
+  switch (rd.type) {
+    case 2: // limited
+    case 3: { // theatrical
+      if (firstTheatrical && daysBetween(firstTheatrical, date) >= 365) return "rerelease";
+      if (rd.type === 3) return date === dates([3])[0] ? "theatrical" : null;
+      // A limited run counts only before the movie goes wide.
+      const firstWide = dates([3])[0];
+      return date === dates([2])[0] && (!firstWide || date < firstWide) ? "limited" : null;
+    }
+    case 4: { // digital
+      if (date !== dates([4])[0]) return null;
+      if (!firstTheatrical || firstTheatrical > date) {
+        return popularity >= config.minStreamingPopularity ? "streaming" : null;
+      }
+      const sinceTheaters = daysBetween(theatrical.filter((d) => d <= date).at(-1), date);
+      return sinceTheaters <= 183 && popularity >= config.minRentPopularity ? "rent" : null;
+    }
+    default: // premieres, discs and TV airings fit neither list
+      return null;
+  }
 }
 
 // MARK: - TV
@@ -328,6 +374,7 @@ function compact(obj) {
 function sortKeys(obj) {
   return Object.fromEntries(Object.keys(obj).sort((a, b) => a - b).map((k) => [k, obj[k]]));
 }
+function daysBetween(a, b) { return Math.round((Date.parse(b) - Date.parse(a)) / 86_400_000); }
 function addDays(date, days) { return new Date(date.getTime() + days * 86_400_000); }
 function isoDate(date) { return date.toISOString().slice(0, 10); }
 function sleep(ms) { return new Promise((r) => setTimeout(r, ms)); }

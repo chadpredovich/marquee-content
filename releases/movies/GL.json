@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "country": "GL",
   "releases": [
-    {"id":1213227,"date":"2026-12-04","type":"theatrical"},
-    {"id":940009,"date":"2026-12-18","type":"digital","note":"Netflix"}
+    {"id":1213227,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
+    {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"}
   ]
 }

@@ -62,16 +62,31 @@ DRY_RUN=1 DAYS_AHEAD=14 TMDB_ACCESS_TOKEN=... node scripts/build-releases.mjs
 ```
 
 Options (env): `DAYS_BACK` (30), `DAYS_AHEAD` (180), `MIN_MOVIE_POPULARITY` (1),
-`MIN_TV_POPULARITY` (5), `CONCURRENCY` (20), `DRY_RUN=1`.
+`MIN_TV_POPULARITY` (5), `MIN_STREAMING_POPULARITY` (5), `MIN_RENT_POPULARITY`
+(10), `CONCURRENCY` (20), `DRY_RUN=1`.
 
 | File | Contents |
 | --- | --- |
 | `releases/index.json` | `schemaVersion`, `generatedAt`, `window`, and every TMDB country with its release `count` |
 | `releases/movies.json` | `movies`: TMDB id → `title`, `originalTitle`, `posterPath`, `backdropPath`, … |
-| `releases/movies/XX.json` | one per country (ISO 3166-1): `releases: [{ id, date, type, certification?, note? }]`, sorted by date then popularity |
+| `releases/movies/XX.json` | one per country (ISO 3166-1): `releases: [{ id, date, type, kind, certification?, note? }]`, sorted by date then popularity |
 | `releases/tv.json` | `shows` (id → name, poster, networks, originCountry) and `episodes: [{ id, date, season, episode, kind }]` |
 
-`type` is `premiere`, `limited`, `theatrical`, `digital`, `physical` or `tv`.
+`type` is TMDB's release type: `premiere`, `limited`, `theatrical`, `digital`,
+`physical` or `tv`. `kind` says which of the app's two calendars the release is
+on, judged against every release the movie has in that country; releases that
+fit neither are left out:
+
+| List | `kind` | Rule |
+| --- | --- | --- |
+| In Theaters | `limited` | its first limited release, before any wide release |
+| In Theaters | `theatrical` | its first wide release |
+| In Theaters | `rerelease` | back in theaters a year or more after its first run |
+| Streaming | `streaming` | its first digital release, with no earlier theatrical release (a streaming original); popularity ≥ `MIN_STREAMING_POPULARITY` |
+| Streaming | `rent` | its first digital release, within six months of a theatrical run; popularity ≥ `MIN_RENT_POPULARITY` |
+
+The app's Streaming list adds TV season premieres from `tv.json`. For digital
+releases, `note` is usually the service ("Netflix").
 Countries with no releases in the window have no file (their `count` is 0).
 TMDB doesn't have per-country TV air dates, so TV is a single file.
 

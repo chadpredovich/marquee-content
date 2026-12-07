@@ -2,6 +2,6 @@
   "schemaVersion": 1,
   "country": "SM",
   "releases": [
-    {"id":1213227,"date":"2026-12-04","type":"theatrical"}
+    {"id":1213227,"date":"2026-12-04","type":"theatrical","kind":"theatrical"}
   ]
 }

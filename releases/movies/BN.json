@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "country": "BN",
   "releases": [
-    {"id":1616687,"date":"2026-11-12","type":"digital","note":"Netflix"},
-    {"id":1316347,"date":"2026-11-26","type":"theatrical"},
-    {"id":1480276,"date":"2026-12-03","type":"theatrical"},
-    {"id":1003596,"date":"2026-12-17","type":"theatrical"},
-    {"id":1170608,"date":"2026-12-17","type":"theatrical"}
+    {"id":1616687,"date":"2026-11-12","type":"digital","kind":"streaming","note":"Netflix"},
+    {"id":1316347,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
+    {"id":1480276,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
+    {"id":1003596,"date":"2026-12-17","type":"theatrical","kind":"theatrical"},
+    {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical"}
   ]
 }
