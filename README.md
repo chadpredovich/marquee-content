@@ -1,9 +1,12 @@
 # marquee-content
 
-Featured lists for the Marquee iOS app, served by GitHub Pages.
+Featured lists and the release calendar for the Marquee iOS app, served by
+Vercel at `https://marquee-content.vercel.app` (project `marquee-content`;
+every push to `main` deploys). GitHub Pages also still serves the repo for
+older app builds.
 
 - **`featured.json`**: the lists the app shows. Served at
-  `https://chadpredovich.github.io/marquee-content/featured.json`.
+  `https://marquee-content.vercel.app/featured.json`.
 - **`admin/`**: a small web app for editing it. Open
   `https://chadpredovich.github.io/marquee-content/admin/`.
 
