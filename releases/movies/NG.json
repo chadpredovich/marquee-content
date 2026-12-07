@@ -10,6 +10,7 @@
     {"id":1801852,"date":"2026-12-04","type":"digital","note":"Apple TV"},
     {"id":1860352,"date":"2026-12-04","type":"digital","note":"Netflix"},
     {"id":1744003,"date":"2026-12-04","type":"theatrical"},
+    {"id":621304,"date":"2026-12-08","type":"premiere","note":"Lagos"},
     {"id":1003596,"date":"2026-12-18","type":"theatrical"},
     {"id":1170608,"date":"2026-12-18","type":"theatrical"}
   ]

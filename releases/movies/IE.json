@@ -98,6 +98,7 @@
     {"id":1213227,"date":"2026-12-04","type":"theatrical","certification":"15A"},
     {"id":1455247,"date":"2026-12-04","type":"theatrical","certification":"15A"},
     {"id":1636410,"date":"2026-12-04","type":"digital","note":"Virtual Premiere"},
+    {"id":1185344,"date":"2026-12-07","type":"digital","note":"Prime Video"},
     {"id":1437981,"date":"2026-12-09","type":"theatrical","certification":"15A"},
     {"id":1284046,"date":"2026-12-11","type":"theatrical"},
     {"id":1744003,"date":"2026-12-11","type":"theatrical","certification":"16"},

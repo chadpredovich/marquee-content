@@ -117,7 +117,7 @@
     {"id":1317410,"date":"2026-12-04","type":"theatrical"},
     {"id":1592586,"date":"2026-12-04","type":"theatrical"},
     {"id":1758055,"date":"2026-12-04","type":"theatrical","certification":"18+"},
-    {"id":1448971,"date":"2026-12-04","type":"theatrical"},
+    {"id":1448971,"date":"2026-12-04","type":"theatrical","certification":"0+"},
     {"id":45935,"date":"2026-12-05","type":"limited","note":"4k修復版"},
     {"id":11553,"date":"2026-12-06","type":"limited","note":"4k修復版"},
     {"id":8426,"date":"2026-12-11","type":"theatrical","note":"30週年4k重映"},

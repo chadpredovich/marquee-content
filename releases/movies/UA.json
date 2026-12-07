@@ -40,6 +40,7 @@
     {"id":940009,"date":"2026-12-18","type":"digital","note":"Netflix"},
     {"id":1260649,"date":"2026-12-24","type":"theatrical","certification":"12+"},
     {"id":1300926,"date":"2026-12-25","type":"theatrical","certification":"0+"},
+    {"id":1600653,"date":"2026-12-31","type":"theatrical","certification":"12+"},
     {"id":1084728,"date":"2026-12-31","type":"theatrical"},
     {"id":1401052,"date":"2026-12-31","type":"theatrical","certification":"18+"},
     {"id":791523,"date":"2027-01-07","type":"theatrical","certification":"0+"},

@@ -81,7 +81,7 @@
     {"id":1437696,"date":"2026-12-07","type":"premiere","note":"bc30"},
     {"id":1167307,"date":"2026-12-09","type":"theatrical"},
     {"id":31347,"date":"2026-12-10","type":"theatrical"},
-    {"id":1448971,"date":"2026-12-10","type":"theatrical"},
+    {"id":1448971,"date":"2026-12-10","type":"theatrical","certification":"IIA"},
     {"id":747509,"date":"2026-12-10","type":"theatrical","certification":"IIA"},
     {"id":1381071,"date":"2026-12-11","type":"theatrical","certification":"IIA","note":"Black and white version"},
     {"id":304023,"date":"2026-12-12","type":"limited","certification":"IIA","note":"4k restoration"},
