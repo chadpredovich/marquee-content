@@ -45,3 +45,33 @@ Without a GitHub token the admin opens read-only.
 `kind` is `movie`, `tv` or `person`. `title` on items is only for readability;
 the app loads current details from TMDB. Changing a list's `id` makes it a new
 row in the app (users' hide/reorder choices are keyed by it).
+
+## Release calendar (`releases/`)
+
+Built daily from TMDB by `scripts/build-releases.mjs`, run by the
+**Release calendar** GitHub Action (`.github/workflows/releases.yml`). It
+needs a repo secret `TMDB_ACCESS_TOKEN` (the v4 API Read Access Token). Run it
+by hand from the Actions tab (Run workflow) or locally:
+
+```sh
+TMDB_ACCESS_TOKEN=... node scripts/build-releases.mjs          # writes releases/
+DRY_RUN=1 DAYS_AHEAD=14 TMDB_ACCESS_TOKEN=... node scripts/build-releases.mjs
+```
+
+Options (env): `DAYS_BACK` (30), `DAYS_AHEAD` (180), `MIN_MOVIE_POPULARITY` (1),
+`MIN_TV_POPULARITY` (5), `CONCURRENCY` (20), `DRY_RUN=1`.
+
+| File | Contents |
+| --- | --- |
+| `releases/index.json` | `schemaVersion`, `generatedAt`, `window`, and every TMDB country with its release `count` |
+| `releases/movies.json` | `movies`: TMDB id → `title`, `originalTitle`, `posterPath`, `backdropPath`, … |
+| `releases/movies/XX.json` | one per country (ISO 3166-1): `releases: [{ id, date, type, certification?, note? }]`, sorted by date then popularity |
+| `releases/tv.json` | `shows` (id → name, poster, networks, originCountry) and `episodes: [{ id, date, season, episode, kind }]` |
+
+`type` is `premiere`, `limited`, `theatrical`, `digital`, `physical` or `tv`.
+Countries with no releases in the window have no file (their `count` is 0).
+TMDB doesn't have per-country TV air dates, so TV is a single file.
+
+Only `index.json` changes on every run; the Action commits only when the
+other files change. `vercel.json` sets cache headers if this repo is also
+deployed on Vercel.

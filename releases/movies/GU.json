@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "country": "GU",
+  "releases": [
+    {"id":1780407,"date":"2026-11-13","type":"digital","note":"Apple TV"},
+    {"id":1050981,"date":"2026-11-13","type":"digital","note":"Apple TV"},
+    {"id":1710024,"date":"2026-11-13","type":"theatrical"},
+    {"id":1280115,"date":"2026-11-25","type":"digital","note":"Apple TV"},
+    {"id":1801852,"date":"2026-12-04","type":"digital","note":"Apple TV"},
+    {"id":940009,"date":"2026-12-18","type":"digital","note":"Netflix"},
+    {"id":1147572,"date":"2027-04-02","type":"digital","note":"Netflix"}
+  ]
+}

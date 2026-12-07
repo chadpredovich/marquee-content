@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "country": "FM",
+  "releases": [
+    {"id":1780407,"date":"2026-11-13","type":"digital","note":"Apple TV"},
+    {"id":1050981,"date":"2026-11-13","type":"digital","note":"Apple TV"},
+    {"id":1280115,"date":"2026-11-25","type":"digital","note":"Apple TV"},
+    {"id":1801852,"date":"2026-12-04","type":"digital","note":"Apple TV"}
+  ]
+}

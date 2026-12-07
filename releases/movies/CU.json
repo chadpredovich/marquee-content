@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CU",
+  "releases": [
+    {"id":1616687,"date":"2026-11-12","type":"digital","note":"Netflix"},
+    {"id":1393615,"date":"2026-12-04","type":"premiere","note":"International Festival of New Latin American Cinema"},
+    {"id":1596283,"date":"2026-12-04","type":"premiere","note":"International Festival of New Latin American Cinema"},
+    {"id":11655,"date":"2026-12-05","type":"premiere","note":"International Festival of New Latin American Cinema"},
+    {"id":1096642,"date":"2026-12-05","type":"premiere","note":"International Festival of New Latin American Cinema"},
+    {"id":1616188,"date":"2026-12-05","type":"premiere","note":"International Festival of New Latin American Cinema"},
+    {"id":1487074,"date":"2026-12-05","type":"premiere","note":"International Festival of New Latin American Cinema"},
+    {"id":1437703,"date":"2026-12-06","type":"premiere","note":"International Festival of New Latin American Cinema"},
+    {"id":1056494,"date":"2026-12-06","type":"premiere","note":"International Festival of New Latin American Cinema"},
+    {"id":1176962,"date":"2026-12-07","type":"premiere","note":"International Festival of New Latin American Cinema"},
+    {"id":1623608,"date":"2026-12-07","type":"premiere","note":"International Festival of New Latin American Cinema"},
+    {"id":1563588,"date":"2026-12-07","type":"premiere","note":"International Festival of New Latin American Cinema"},
+    {"id":1437696,"date":"2026-12-08","type":"premiere","note":"International Festival of New Latin American Cinema"},
+    {"id":1536433,"date":"2026-12-08","type":"premiere","note":"International Festival of New Latin American Cinema"},
+    {"id":940009,"date":"2026-12-18","type":"digital","note":"Netflix"},
+    {"id":1532610,"date":"2027-01-08","type":"digital","note":"Netflix"}
+  ]
+}

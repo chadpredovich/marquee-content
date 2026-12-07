@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "country": "MY",
+  "releases": [
+    {"id":1562642,"date":"2026-11-12","type":"theatrical","certification":"P13"},
+    {"id":1616687,"date":"2026-11-12","type":"digital","note":"Netflix"},
+    {"id":1395111,"date":"2026-11-12","type":"theatrical","certification":"P13"},
+    {"id":1716222,"date":"2026-11-12","type":"theatrical","certification":"18SG"},
+    {"id":1780407,"date":"2026-11-13","type":"digital","certification":"U","note":"Apple TV"},
+    {"id":1050981,"date":"2026-11-13","type":"digital","certification":"18SG","note":"Apple TV"},
+    {"id":1437511,"date":"2026-11-19","type":"theatrical"},
+    {"id":1622688,"date":"2026-11-19","type":"theatrical","certification":"P13"},
+    {"id":1637577,"date":"2026-11-19","type":"theatrical","certification":"P13"},
+    {"id":1316347,"date":"2026-11-23","type":"premiere","certification":"P13","note":"Selangor"},
+    {"id":1280115,"date":"2026-11-25","type":"digital","certification":"P13","note":"Apple TV"},
+    {"id":1480276,"date":"2026-11-26","type":"theatrical"},
+    {"id":1316347,"date":"2026-11-26","type":"theatrical","certification":"P13"},
+    {"id":1765072,"date":"2026-12-03","type":"theatrical"},
+    {"id":1616675,"date":"2026-12-03","type":"digital","note":"Netflix"},
+    {"id":1590723,"date":"2026-12-03","type":"theatrical","certification":"18SG"},
+    {"id":1815017,"date":"2026-12-03","type":"theatrical","certification":"P13"},
+    {"id":1801852,"date":"2026-12-04","type":"digital","certification":"U","note":"Apple TV"},
+    {"id":1213227,"date":"2026-12-04","type":"theatrical"},
+    {"id":1003596,"date":"2026-12-17","type":"theatrical"},
+    {"id":1170608,"date":"2026-12-17","type":"theatrical","certification":"P13"},
+    {"id":940009,"date":"2026-12-18","type":"digital","note":"Netflix"},
+    {"id":1627094,"date":"2026-12-24","type":"theatrical"},
+    {"id":1147572,"date":"2027-02-11","type":"theatrical"}
+  ]
+}

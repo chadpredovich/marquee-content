@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "country": "AS",
+  "releases": [
+    {"id":1780407,"date":"2026-11-12","type":"digital","note":"Apple TV"},
+    {"id":1050981,"date":"2026-11-13","type":"digital","note":"Apple TV"},
+    {"id":1280115,"date":"2026-11-24","type":"digital","note":"Apple TV"},
+    {"id":1801852,"date":"2026-12-03","type":"digital","note":"Apple TV"},
+    {"id":1147572,"date":"2027-04-01","type":"digital","note":"Netflix"}
+  ]
+}

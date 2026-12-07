@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "country": "VI",
+  "releases": [
+    {"id":1616687,"date":"2026-11-12","type":"digital","certification":"R","note":"Netflix"},
+    {"id":1780407,"date":"2026-11-12","type":"digital","certification":"G","note":"Apple TV"},
+    {"id":1757174,"date":"2026-11-12","type":"digital","certification":"R","note":"Netflix"},
+    {"id":1050981,"date":"2026-11-12","type":"digital","certification":"R","note":"Apple TV"},
+    {"id":1611767,"date":"2026-11-23","type":"digital","certification":"PG-13","note":"Prime Video"},
+    {"id":1280115,"date":"2026-11-24","type":"digital","certification":"PG-13","note":"Apple TV"},
+    {"id":1480665,"date":"2026-11-27","type":"digital","certification":"R","note":"Netflix"},
+    {"id":1801852,"date":"2026-12-03","type":"digital","certification":"G","note":"Apple TV"},
+    {"id":969681,"date":"2026-12-15","type":"physical","certification":"PG-13","note":"4K Ultra HD / Blu-ray / DVD"},
+    {"id":1147572,"date":"2027-04-02","type":"digital","note":"Netflix"}
+  ]
+}

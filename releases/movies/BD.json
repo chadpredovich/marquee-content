@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "country": "BD",
+  "releases": [
+    {"id":1616687,"date":"2026-11-12","type":"digital","note":"Netflix"},
+    {"id":1561347,"date":"2027-01-09","type":"premiere","note":"Dhaka International Film Festival"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "country": "NP",
+  "releases": [
+    {"id":1286656,"date":"2026-11-13","type":"theatrical"},
+    {"id":1780407,"date":"2026-11-13","type":"digital","note":"Apple TV"},
+    {"id":1384528,"date":"2026-11-20","type":"theatrical"},
+    {"id":1280115,"date":"2026-11-25","type":"digital","note":"Apple TV"},
+    {"id":1381071,"date":"2026-11-27","type":"theatrical"},
+    {"id":1209723,"date":"2026-11-27","type":"theatrical"},
+    {"id":1510775,"date":"2026-11-27","type":"theatrical"},
+    {"id":1801852,"date":"2026-12-04","type":"digital","note":"Apple TV"},
+    {"id":1475768,"date":"2026-12-04","type":"theatrical"},
+    {"id":1489396,"date":"2026-12-04","type":"theatrical"},
+    {"id":1603262,"date":"2026-12-11","type":"theatrical"},
+    {"id":1003596,"date":"2026-12-18","type":"theatrical"},
+    {"id":1170608,"date":"2026-12-18","type":"theatrical"},
+    {"id":1145110,"date":"2026-12-24","type":"theatrical"},
+    {"id":1260649,"date":"2026-12-25","type":"theatrical"}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "country": "EG",
+  "releases": [
+    {"id":1658555,"date":"2026-11-11","type":"theatrical"},
+    {"id":1286656,"date":"2026-11-12","type":"premiere","note":"Cairo International Film Festival "},
+    {"id":1616687,"date":"2026-11-12","type":"digital","note":"Netflix"},
+    {"id":1553969,"date":"2026-11-12","type":"premiere","note":"Cairo International Film Festival"},
+    {"id":1780407,"date":"2026-11-13","type":"digital","note":"Apple TV"},
+    {"id":1050981,"date":"2026-11-13","type":"digital","note":"Apple TV"},
+    {"id":1473148,"date":"2026-11-13","type":"premiere","note":"Cairo International Film Festival"},
+    {"id":1013822,"date":"2026-11-13","type":"premiere","note":"Cairo International Film Festival"},
+    {"id":1702665,"date":"2026-11-13","type":"premiere","note":"Cairo International Film Festival "},
+    {"id":848700,"date":"2026-11-14","type":"premiere","note":"Cairo International Film Festival"},
+    {"id":1754364,"date":"2026-11-14","type":"premiere","note":"Cairo International Film Festival"},
+    {"id":1425487,"date":"2026-11-14","type":"premiere","note":"Cairo International Film Festival"},
+    {"id":1591675,"date":"2026-11-15","type":"premiere","note":"Cairo International Film Festival"},
+    {"id":920647,"date":"2026-11-15","type":"premiere","note":"Cairo International Film Festival"},
+    {"id":748681,"date":"2026-11-15","type":"premiere","note":"Cairo International Film Festival"},
+    {"id":1472813,"date":"2026-11-16","type":"premiere","note":"Cairo International Film Festival"},
+    {"id":1596296,"date":"2026-11-18","type":"premiere","note":"Cairo International Film Festival"},
+    {"id":1280115,"date":"2026-11-25","type":"digital","note":"Apple TV"},
+    {"id":1580281,"date":"2026-11-25","type":"theatrical"},
+    {"id":1765072,"date":"2026-11-26","type":"theatrical"},
+    {"id":1702665,"date":"2026-12-03","type":"theatrical"},
+    {"id":1801852,"date":"2026-12-04","type":"digital","note":"Apple TV"},
+    {"id":1859782,"date":"2026-12-04","type":"theatrical"},
+    {"id":940009,"date":"2026-12-18","type":"digital","note":"Netflix"}
+  ]
+}
