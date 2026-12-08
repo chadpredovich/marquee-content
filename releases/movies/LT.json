@@ -30,16 +30,18 @@
     {"id":1241803,"date":"2026-12-11","type":"theatrical","kind":"theatrical"},
     {"id":1613021,"date":"2026-12-11","type":"theatrical","kind":"theatrical","certification":"N-13"},
     {"id":1578318,"date":"2026-12-11","type":"theatrical","kind":"theatrical","certification":"V"},
+    {"id":1170608,"date":"2026-12-18","type":"theatrical","kind":"theatrical","certification":"N-13"},
     {"id":1084728,"date":"2026-12-18","type":"theatrical","kind":"theatrical","certification":"N-7"},
     {"id":1260649,"date":"2026-12-25","type":"theatrical","kind":"theatrical"},
+    {"id":1421903,"date":"2027-01-01","type":"theatrical","kind":"theatrical","certification":"N-16"},
     {"id":1247662,"date":"2027-01-08","type":"theatrical","kind":"theatrical","certification":"N-13"},
     {"id":1195803,"date":"2027-01-15","type":"theatrical","kind":"theatrical","certification":"N-16"},
     {"id":1440769,"date":"2027-01-15","type":"theatrical","kind":"theatrical"},
     {"id":1520592,"date":"2027-01-15","type":"theatrical","kind":"theatrical"},
     {"id":1447885,"date":"2027-01-22","type":"theatrical","kind":"theatrical"},
     {"id":1154730,"date":"2027-01-28","type":"theatrical","kind":"theatrical"},
-    {"id":1425472,"date":"2027-01-29","type":"theatrical","kind":"theatrical"},
     {"id":1124006,"date":"2027-01-29","type":"theatrical","kind":"theatrical"},
+    {"id":1425472,"date":"2027-01-29","type":"theatrical","kind":"theatrical"},
     {"id":1340208,"date":"2027-02-05","type":"theatrical","kind":"theatrical"}
   ]
 }

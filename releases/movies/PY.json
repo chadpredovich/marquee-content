@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "country": "PY",
   "releases": [
-    {"id":1366,"date":"2026-11-12","type":"theatrical","kind":"theatrical","note":"Reestreno 50° Aniversario"},
     {"id":891621,"date":"2026-11-12","type":"theatrical","kind":"theatrical","note":"S13"},
+    {"id":1366,"date":"2026-11-12","type":"theatrical","kind":"theatrical","note":"Reestreno 50° Aniversario"},
     {"id":1616687,"date":"2026-11-12","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1288059,"date":"2026-11-12","type":"theatrical","kind":"theatrical","note":"S13"},
     {"id":1780407,"date":"2026-11-12","type":"digital","kind":"streaming","note":"Apple TV"},

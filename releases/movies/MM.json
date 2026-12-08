@@ -2,6 +2,9 @@
   "schemaVersion": 1,
   "country": "MM",
   "releases": [
-    {"id":1480276,"date":"2026-12-03","type":"theatrical","kind":"theatrical"}
+    {"id":1480276,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
+    {"id":438631,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
+    {"id":693134,"date":"2026-12-11","type":"theatrical","kind":"rerelease"},
+    {"id":1170608,"date":"2026-12-18","type":"theatrical","kind":"theatrical"}
   ]
 }
