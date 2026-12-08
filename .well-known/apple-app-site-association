@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["9KK7S63KZT.com.44points.marquee"],
+        "components": [
+          { "/": "/movie/*", "comment": "Movie share pages" },
+          { "/": "/tv/*", "comment": "TV share pages" },
+          { "/": "/person/*", "comment": "Person share pages" }
+        ]
+      }
+    ]
+  }
+}

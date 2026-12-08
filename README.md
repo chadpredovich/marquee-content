@@ -93,3 +93,17 @@ TMDB doesn't have per-country TV air dates, so TV is a single file.
 Only `index.json` changes on every run; the Action commits only when the
 other files change. `vercel.json` sets cache headers if this repo is also
 deployed on Vercel.
+
+## Share pages (`api/share.js`)
+
+`/movie/<id>`, `/tv/<id>` and `/person/<id>` (TMDB ids) are what the app's
+**Share** button sends. `vercel.json` rewrites them to `api/share.js`, which
+returns a small page with Open Graph tags, so Messages, Slack and others show
+the poster (or profile photo) and title as a rich link. Pages are cached at the
+edge for a day.
+
+- Needs the Vercel env var `TMDB_ACCESS_TOKEN` (the v4 API Read Access Token).
+  Optional `APP_STORE_ID` adds a Smart App Banner and a "Get Marquee" button.
+- `.well-known/apple-app-site-association` makes the same URLs open the app
+  (Universal Links) for anyone who has it installed.
+- Messages caches previews by URL; add `?v=2` to see a changed page.

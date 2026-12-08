@@ -2,11 +2,20 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "",
   "outputDirectory": ".",
+  "rewrites": [
+    { "source": "/:kind(movie|tv|person)/:id(\\d+)", "destination": "/api/share?kind=:kind&id=:id" }
+  ],
   "headers": [
     {
       "source": "/(.*)\\.json",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=0, s-maxage=600, stale-while-revalidate=86400" }
+      ]
+    },
+    {
+      "source": "/.well-known/apple-app-site-association",
+      "headers": [
+        { "key": "Content-Type", "value": "application/json" }
       ]
     }
   ]
