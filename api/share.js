@@ -1,8 +1,8 @@
-// Share pages for Marquee: /movie/<id>, /tv/<id> and /person/<id> (see the
+// Share pages for Bacon: /movie/<id>, /tv/<id> and /person/<id> (see the
 // rewrites in vercel.json). Each returns a small HTML page whose Open Graph
 // tags give Messages, Slack and others a rich preview: the poster (or
 // profile photo) with the title. With the app installed, the same URLs open
-// Marquee as Universal Links (.well-known/apple-app-site-association).
+// Bacon as Universal Links (.well-known/apple-app-site-association).
 //
 // Needs the TMDB_ACCESS_TOKEN env var (the v4 API Read Access Token).
 // Optional: APP_STORE_ID, for the Smart App Banner and the App Store link.
@@ -82,7 +82,7 @@ function lifespan(d) {
 function render(p) {
   const meta = [
     ["og:type", "website"],
-    ["og:site_name", "Marquee"],
+    ["og:site_name", "Bacon"],
     ["og:title", p.title],
     ["og:description", p.subtitle || p.description],
     ["og:url", p.url],
@@ -134,8 +134,8 @@ function render(p) {
     <h1>${esc(p.title)}</h1>
     ${p.subtitle ? `<p class="sub">${esc(p.subtitle)}</p>` : ""}
     ${p.description ? `<p class="desc">${esc(p.description)}</p>` : ""}
-    ${appStore ? `<a class="button" href="${esc(appStore)}">Get Marquee</a>` : ""}
-    <footer>Shared from Marquee. Data and images from <a href="https://www.themoviedb.org">TMDB</a>.
+    ${appStore ? `<a class="button" href="${esc(appStore)}">Get Bacon</a>` : ""}
+    <footer>Shared from Bacon. Data and images from <a href="https://www.themoviedb.org">TMDB</a>.
       This product uses the TMDB API but is not endorsed or certified by TMDB.</footer>
   </main>
 </body>

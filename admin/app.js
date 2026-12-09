@@ -1,4 +1,4 @@
-// Marquee featured-lists admin.
+// Bacon featured-lists admin.
 // A static page: reads/writes featured.json through the GitHub Contents API and
 // uses TMDB for search and posters. Tokens live only in this browser's localStorage.
 

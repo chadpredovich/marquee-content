@@ -1,6 +1,6 @@
 # marquee-content
 
-Featured lists and the release calendar for the Marquee iOS app, served by
+Featured lists and the release calendar for the Bacon iOS app, served by
 Vercel at `https://marquee-content.vercel.app` (project `marquee-content`;
 every push to `main` deploys). GitHub Pages also still serves the repo for
 older app builds.
@@ -103,7 +103,7 @@ the poster (or profile photo) and title as a rich link. Pages are cached at the
 edge for a day.
 
 - Needs the Vercel env var `TMDB_ACCESS_TOKEN` (the v4 API Read Access Token).
-  Optional `APP_STORE_ID` adds a Smart App Banner and a "Get Marquee" button.
+  Optional `APP_STORE_ID` adds a Smart App Banner and a "Get Bacon" button.
 - `.well-known/apple-app-site-association` makes the same URLs open the app
   (Universal Links) for anyone who has it installed.
 - Messages caches previews by URL; add `?v=2` to see a changed page.

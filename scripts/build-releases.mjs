@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Builds the release calendar for the Marquee app from the TMDB API.
+// Builds the release calendar for the Bacon app from the TMDB API.
 //
 //   TMDB_ACCESS_TOKEN=... node scripts/build-releases.mjs
 //

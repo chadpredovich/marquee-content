@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["9KK7S63KZT.com.44points.marquee"],
+        "appIDs": ["9KK7S63KZT.com.44points.bacon"],
         "components": [
           { "/": "/movie/*", "comment": "Movie share pages" },
           { "/": "/tv/*", "comment": "TV share pages" },
