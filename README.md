@@ -7,6 +7,12 @@ older app builds.
 
 - **`featured.json`**: the lists the app shows. Served at
   `https://marquee-content.vercel.app/featured.json`.
+- **`bacon.json`**: the Bacon number index: Kevin Bacon's movies, everyone
+  in them, and every movie those people acted in, so the app can place
+  anyone within two steps of him without extra TMDB requests. Rebuilt weekly
+  by `.github/workflows/bacon.yml` (`scripts/build-bacon.mjs`, about 2,700
+  TMDB requests; run it locally with `TMDB_ACCESS_TOKEN=… node
+  scripts/build-bacon.mjs`).
 - **`admin/`**: a small web app for editing it. Open
   `https://chadpredovich.github.io/marquee-content/admin/`.
 
