@@ -6,6 +6,10 @@
 //
 // Needs the TMDB_ACCESS_TOKEN env var (the v4 API Read Access Token).
 // Optional: APP_STORE_ID, for the Smart App Banner and the App Store link.
+//
+// ?poster=<file> (a TMDB image file name, like abc123.jpg) uses that poster
+// instead of TMDB's primary one: the app sends it when the sharer picked
+// their own poster for the page.
 
 const TMDB = "https://api.themoviedb.org/3";
 const IMG = "https://image.tmdb.org/t/p";
@@ -34,8 +38,9 @@ export default async function handler(req, res) {
     return res.end("TMDB request failed");
   }
 
-  const page = describe(kind, await tmdb.json());
-  page.url = `https://${req.headers.host}/${kind}/${id}`;
+  const poster = kind === "person" ? null : posterFile(req.query.poster);
+  const page = describe(kind, await tmdb.json(), poster);
+  page.url = `https://${req.headers.host}/${kind}/${id}${poster ? `?poster=${poster}` : ""}`;
   page.appStoreID = process.env.APP_STORE_ID?.trim() || null;
 
   res.statusCode = 200;
@@ -46,7 +51,7 @@ export default async function handler(req, res) {
 }
 
 /** The fields a page needs, from a TMDB movie, show or person. */
-function describe(kind, d) {
+function describe(kind, d, poster) {
   if (kind === "person") {
     return {
       title: d.name,
@@ -64,12 +69,18 @@ function describe(kind, d) {
     subtitle: [year, kind === "tv" ? "TV Series" : null, ...genres].filter(Boolean).join(" · "),
     description: truncate(d.overview, 300),
     // Portrait art gives Messages its large card; fall back to the backdrop.
-    image: d.poster_path
-      ? { url: `${IMG}/w780${d.poster_path}`, width: 780, height: 1170 }
+    image: poster || d.poster_path
+      ? { url: `${IMG}/w780${poster ? `/${poster}` : d.poster_path}`, width: 780, height: 1170 }
       : d.backdrop_path
         ? { url: `${IMG}/w1280${d.backdrop_path}`, width: 1280, height: 720 }
         : null,
   };
+}
+
+/** A TMDB image file name from ?poster=, or null if it isn't one. */
+function posterFile(value) {
+  const file = String(value ?? "").replace(/^\//, "");
+  return /^[A-Za-z0-9_-]{1,64}\.(jpg|jpeg|png|webp)$/.test(file) ? file : null;
 }
 
 function lifespan(d) {
