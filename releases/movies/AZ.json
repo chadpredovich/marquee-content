@@ -10,8 +10,8 @@
     {"id":1050981,"date":"2026-11-13","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":1561834,"date":"2026-11-18","type":"theatrical","kind":"theatrical","note":"18+"},
     {"id":1300968,"date":"2026-11-19","type":"theatrical","kind":"theatrical","note":"12+"},
+    {"id":1437511,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
     {"id":1765072,"date":"2026-11-19","type":"theatrical","kind":"theatrical","note":"18+"},
-    {"id":1437511,"date":"2026-11-19","type":"theatrical","kind":"theatrical","note":"18+"},
     {"id":1734716,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
     {"id":1608012,"date":"2026-11-20","type":"theatrical","kind":"theatrical","note":"with Azerbaijani subtitles"},
     {"id":1400336,"date":"2026-11-25","type":"theatrical","kind":"theatrical"},
@@ -27,9 +27,12 @@
     {"id":1096831,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
     {"id":1003596,"date":"2026-12-17","type":"theatrical","kind":"theatrical"},
     {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical","note":"16+"},
+    {"id":1391239,"date":"2026-12-23","type":"theatrical","kind":"theatrical","note":"18+"},
     {"id":1260649,"date":"2026-12-30","type":"theatrical","kind":"theatrical","note":"12+"},
     {"id":1300926,"date":"2026-12-31","type":"theatrical","kind":"theatrical","note":"6+"},
     {"id":1526383,"date":"2026-12-31","type":"theatrical","kind":"theatrical","note":" 18+"},
-    {"id":1408207,"date":"2027-01-01","type":"theatrical","kind":"theatrical"}
+    {"id":1408207,"date":"2027-01-01","type":"theatrical","kind":"theatrical"},
+    {"id":621304,"date":"2027-01-13","type":"theatrical","kind":"theatrical","note":"12+"},
+    {"id":1440769,"date":"2027-01-14","type":"theatrical","kind":"theatrical","note":"18+"}
   ]
 }

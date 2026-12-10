@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "country": "MT",
   "releases": [
-    {"id":656908,"date":"2026-11-08","type":"theatrical","kind":"theatrical"},
     {"id":1616687,"date":"2026-11-12","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1780407,"date":"2026-11-13","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":1050981,"date":"2026-11-13","type":"digital","kind":"streaming","note":"Apple TV"},

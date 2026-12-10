@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "country": "BE",
   "releases": [
-    {"id":1567605,"date":"2026-11-11","type":"theatrical","kind":"theatrical","certification":"14"},
     {"id":1437511,"date":"2026-11-11","type":"theatrical","kind":"theatrical","certification":"16"},
+    {"id":1567605,"date":"2026-11-11","type":"theatrical","kind":"theatrical","certification":"14"},
     {"id":1585239,"date":"2026-11-11","type":"theatrical","kind":"theatrical"},
     {"id":848700,"date":"2026-11-11","type":"theatrical","kind":"theatrical"},
     {"id":1616687,"date":"2026-11-12","type":"digital","kind":"streaming","note":"Netflix"},
@@ -12,7 +12,6 @@
     {"id":1765072,"date":"2026-11-15","type":"limited","kind":"limited"},
     {"id":1300968,"date":"2026-11-18","type":"theatrical","kind":"theatrical","certification":"12"},
     {"id":1476614,"date":"2026-11-18","type":"theatrical","kind":"theatrical"},
-    {"id":1447885,"date":"2026-11-18","type":"theatrical","kind":"theatrical"},
     {"id":1538497,"date":"2026-11-25","type":"theatrical","kind":"theatrical","certification":"6"},
     {"id":1400336,"date":"2026-11-25","type":"theatrical","kind":"theatrical","certification":"9"},
     {"id":1280115,"date":"2026-11-25","type":"digital","kind":"streaming","certification":"12","note":"Apple TV"},
@@ -32,13 +31,21 @@
     {"id":1422041,"date":"2026-12-16","type":"theatrical","kind":"theatrical"},
     {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1765072,"date":"2026-12-30","type":"theatrical","kind":"theatrical"},
+    {"id":1421903,"date":"2027-01-06","type":"theatrical","kind":"theatrical"},
     {"id":1532610,"date":"2027-01-06","type":"theatrical","kind":"theatrical"},
     {"id":1437696,"date":"2027-01-13","type":"theatrical","kind":"theatrical"},
+    {"id":1440769,"date":"2027-01-13","type":"theatrical","kind":"theatrical"},
     {"id":701244,"date":"2027-01-15","type":"digital","kind":"streaming","note":"Netflix"},
+    {"id":1492198,"date":"2027-01-27","type":"theatrical","kind":"theatrical"},
+    {"id":621304,"date":"2027-01-27","type":"theatrical","kind":"theatrical"},
     {"id":920167,"date":"2027-01-27","type":"theatrical","kind":"theatrical"},
+    {"id":1384758,"date":"2027-02-03","type":"theatrical","kind":"theatrical"},
     {"id":1425859,"date":"2027-02-03","type":"theatrical","kind":"theatrical"},
-    {"id":1364629,"date":"2027-02-03","type":"theatrical","kind":"theatrical"},
     {"id":1299329,"date":"2027-02-24","type":"theatrical","kind":"theatrical"},
-    {"id":814795,"date":"2027-03-24","type":"theatrical","kind":"theatrical"}
+    {"id":1401586,"date":"2027-03-17","type":"theatrical","kind":"theatrical","certification":"9"},
+    {"id":1288438,"date":"2027-03-24","type":"theatrical","kind":"theatrical"},
+    {"id":814795,"date":"2027-03-24","type":"theatrical","kind":"theatrical"},
+    {"id":1397972,"date":"2027-04-07","type":"theatrical","kind":"theatrical"},
+    {"id":1417668,"date":"2027-05-26","type":"theatrical","kind":"theatrical"}
   ]
 }

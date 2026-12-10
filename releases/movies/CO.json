@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "country": "CO",
   "releases": [
+    {"id":1437511,"date":"2026-11-12","type":"theatrical","kind":"theatrical"},
     {"id":1567605,"date":"2026-11-12","type":"theatrical","kind":"theatrical","note":"7-A"},
     {"id":1286656,"date":"2026-11-12","type":"theatrical","kind":"theatrical","note":"7-A"},
-    {"id":1437511,"date":"2026-11-12","type":"theatrical","kind":"theatrical","note":"12-A"},
     {"id":568124,"date":"2026-11-12","type":"theatrical","kind":"rerelease","note":"Re-release"},
     {"id":1616687,"date":"2026-11-12","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":149,"date":"2026-11-12","type":"theatrical","kind":"theatrical","note":"Re-release"},
@@ -14,6 +14,7 @@
     {"id":1500890,"date":"2026-11-12","type":"theatrical","kind":"theatrical"},
     {"id":9799,"date":"2026-11-12","type":"theatrical","kind":"rerelease","note":"Re-estreno 25° aniversario"},
     {"id":1280544,"date":"2026-11-12","type":"theatrical","kind":"theatrical"},
+    {"id":1811235,"date":"2026-11-13","type":"limited","kind":"limited","note":"Festival Internacional de Cine de Villa de Leyva"},
     {"id":1300968,"date":"2026-11-18","type":"theatrical","kind":"theatrical"},
     {"id":1232569,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
     {"id":848700,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
@@ -23,6 +24,7 @@
     {"id":656908,"date":"2026-11-26","type":"theatrical","kind":"theatrical","note":"A12"},
     {"id":1400336,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
     {"id":1794165,"date":"2026-11-26","type":"theatrical","kind":"theatrical","note":"B15"},
+    {"id":1631825,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
     {"id":1269325,"date":"2026-11-27","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1452168,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
@@ -30,7 +32,7 @@
     {"id":1299329,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1379486,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1365598,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
-    {"id":1016069,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
+    {"id":1562642,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"A12"},
     {"id":1003596,"date":"2026-12-16","type":"theatrical","kind":"theatrical"},
     {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical"},
     {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"},
@@ -40,6 +42,7 @@
     {"id":1421903,"date":"2027-01-07","type":"theatrical","kind":"theatrical"},
     {"id":1532610,"date":"2027-01-08","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1422041,"date":"2027-01-14","type":"theatrical","kind":"theatrical"},
+    {"id":1016069,"date":"2027-01-14","type":"theatrical","kind":"theatrical"},
     {"id":1599230,"date":"2027-01-21","type":"theatrical","kind":"theatrical"},
     {"id":1110034,"date":"2027-01-28","type":"theatrical","kind":"theatrical"},
     {"id":920167,"date":"2027-01-28","type":"theatrical","kind":"theatrical"},
@@ -48,6 +51,7 @@
     {"id":1147572,"date":"2027-02-11","type":"theatrical","kind":"theatrical"},
     {"id":1480503,"date":"2027-02-25","type":"theatrical","kind":"theatrical"},
     {"id":1497464,"date":"2027-03-04","type":"theatrical","kind":"theatrical"},
-    {"id":1297467,"date":"2027-03-11","type":"theatrical","kind":"theatrical"}
+    {"id":1297467,"date":"2027-03-11","type":"theatrical","kind":"theatrical"},
+    {"id":1566920,"date":"2027-03-25","type":"limited","kind":"limited"}
   ]
 }

@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "country": "BD",
   "releases": [
-    {"id":1616687,"date":"2026-11-12","type":"digital","kind":"streaming","note":"Netflix"}
+    {"id":1616687,"date":"2026-11-12","type":"digital","kind":"streaming","note":"Netflix"},
+    {"id":1003596,"date":"2026-12-16","type":"limited","kind":"limited","note":"Star Cineplex"}
   ]
 }

@@ -13,6 +13,7 @@
     {"id":1421903,"date":"2027-01-07","type":"theatrical","kind":"theatrical"},
     {"id":1532610,"date":"2027-01-08","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1480503,"date":"2027-02-25","type":"theatrical","kind":"theatrical"},
-    {"id":1297467,"date":"2027-03-11","type":"theatrical","kind":"theatrical"}
+    {"id":1297467,"date":"2027-03-11","type":"theatrical","kind":"theatrical"},
+    {"id":1566920,"date":"2027-03-25","type":"limited","kind":"limited"}
   ]
 }
