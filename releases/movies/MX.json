@@ -13,8 +13,8 @@
     {"id":1757174,"date":"2026-11-12","type":"digital","kind":"streaming","certification":"C","note":"NETFLIX"},
     {"id":1050981,"date":"2026-11-12","type":"digital","kind":"streaming","certification":"B-15","note":"Apple TV"},
     {"id":1308767,"date":"2026-11-12","type":"theatrical","kind":"theatrical","certification":"B"},
+    {"id":1404169,"date":"2026-11-12","type":"theatrical","kind":"theatrical","certification":"A"},
     {"id":1101383,"date":"2026-11-13","type":"digital","kind":"rent","certification":"B","note":"HBO Max"},
-    {"id":1716604,"date":"2026-11-14","type":"digital","kind":"streaming","certification":"AA"},
     {"id":1300968,"date":"2026-11-18","type":"theatrical","kind":"theatrical","certification":"B"},
     {"id":1551025,"date":"2026-11-18","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":848700,"date":"2026-11-19","type":"theatrical","kind":"theatrical","certification":"B-15"},
@@ -26,6 +26,7 @@
     {"id":1538497,"date":"2026-11-26","type":"theatrical","kind":"theatrical","certification":"A"},
     {"id":1400336,"date":"2026-11-26","type":"theatrical","kind":"theatrical","certification":"B"},
     {"id":1794165,"date":"2026-11-26","type":"theatrical","kind":"theatrical","certification":"B"},
+    {"id":1166170,"date":"2026-11-26","type":"theatrical","kind":"theatrical","certification":"B"},
     {"id":969681,"date":"2026-11-27","type":"digital","kind":"rent","certification":"B","note":"HBO Max"},
     {"id":1269325,"date":"2026-11-27","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1715686,"date":"2026-11-27","type":"digital","kind":"streaming","certification":"AA","note":"Disney+"},
@@ -40,6 +41,7 @@
     {"id":1379486,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"C"},
     {"id":1333141,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1233094,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"C"},
+    {"id":1245398,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"B"},
     {"id":1519780,"date":"2026-12-04","type":"digital","kind":"streaming","certification":"A","note":"Disney+"},
     {"id":1562642,"date":"2026-12-10","type":"theatrical","kind":"theatrical","certification":"B-15"},
     {"id":1299329,"date":"2026-12-10","type":"theatrical","kind":"theatrical","certification":"C"},
@@ -94,7 +96,6 @@
     {"id":1381087,"date":"2027-04-15","type":"theatrical","kind":"theatrical"},
     {"id":1084728,"date":"2027-04-29","type":"theatrical","kind":"theatrical"},
     {"id":1120556,"date":"2027-04-29","type":"theatrical","kind":"theatrical"},
-    {"id":1559269,"date":"2027-05-06","type":"theatrical","kind":"theatrical"},
     {"id":1150369,"date":"2027-06-03","type":"theatrical","kind":"theatrical"}
   ]
 }

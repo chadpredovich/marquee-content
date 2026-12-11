@@ -12,7 +12,6 @@
     {"id":1765072,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
     {"id":1702665,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","note":"Apple TV"},
-    {"id":1859782,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
     {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"}
   ]
 }

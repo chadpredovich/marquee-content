@@ -29,14 +29,20 @@
     {"id":1767284,"date":"2026-11-26","type":"theatrical","kind":"theatrical","note":"15+"},
     {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1096831,"date":"2026-12-03","type":"theatrical","kind":"theatrical","note":"PG15"},
+    {"id":1489396,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
     {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":1213227,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
+    {"id":1654912,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
     {"id":1198746,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"PG15"},
+    {"id":1503283,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
     {"id":1049082,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"PG"},
+    {"id":1426968,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"18+"},
     {"id":1572116,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"PG"},
     {"id":1432706,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"18+"},
     {"id":1820399,"date":"2026-12-10","type":"limited","kind":"limited"},
     {"id":1824565,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"15+"},
+    {"id":1648189,"date":"2026-12-11","type":"theatrical","kind":"theatrical"},
+    {"id":1003596,"date":"2026-12-16","type":"theatrical","kind":"theatrical"},
     {"id":1260649,"date":"2026-12-24","type":"theatrical","kind":"theatrical"}
   ]
 }

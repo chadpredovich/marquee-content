@@ -10,8 +10,8 @@
     {"id":1585239,"date":"2026-11-12","type":"theatrical","kind":"theatrical","certification":"16"},
     {"id":1244523,"date":"2026-11-12","type":"digital","kind":"streaming","certification":"16"},
     {"id":1616687,"date":"2026-11-12","type":"digital","kind":"streaming","note":"Netflix"},
-    {"id":1458099,"date":"2026-11-12","type":"theatrical","kind":"theatrical","certification":"6"},
     {"id":31767,"date":"2026-11-12","type":"theatrical","kind":"rerelease","certification":"16","note":"re-release, 4K Restored"},
+    {"id":1458099,"date":"2026-11-12","type":"theatrical","kind":"theatrical","certification":"6"},
     {"id":1401106,"date":"2026-11-12","type":"theatrical","kind":"theatrical","certification":"16"},
     {"id":1382513,"date":"2026-11-12","type":"theatrical","kind":"theatrical","certification":"12"},
     {"id":1021848,"date":"2026-11-12","type":"theatrical","kind":"theatrical","certification":"12"},
@@ -50,6 +50,7 @@
     {"id":1421967,"date":"2026-12-10","type":"theatrical","kind":"theatrical","certification":"12"},
     {"id":797,"date":"2026-12-10","type":"theatrical","kind":"theatrical","certification":"14","note":"Winter Light - De films van Ingmar Bergman"},
     {"id":1472813,"date":"2026-12-10","type":"theatrical","kind":"theatrical","certification":"12"},
+    {"id":1721627,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
     {"id":1003596,"date":"2026-12-16","type":"theatrical","kind":"theatrical"},
     {"id":1170608,"date":"2026-12-16","type":"theatrical","kind":"theatrical","certification":"12"},
     {"id":1739314,"date":"2026-12-16","type":"theatrical","kind":"theatrical","certification":"AL"},
@@ -58,6 +59,7 @@
     {"id":5961,"date":"2026-12-17","type":"theatrical","kind":"rerelease","certification":"12","note":"digitaal gerestaureerd, re-release, Winter Light - De films van Ingmar Bergman"},
     {"id":1241052,"date":"2026-12-17","type":"theatrical","kind":"theatrical","certification":"12"},
     {"id":1258181,"date":"2026-12-17","type":"theatrical","kind":"theatrical","certification":"12"},
+    {"id":1666146,"date":"2026-12-17","type":"theatrical","kind":"theatrical","certification":"AL"},
     {"id":1845269,"date":"2026-12-17","type":"theatrical","kind":"theatrical","certification":"6"},
     {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1260649,"date":"2026-12-24","type":"theatrical","kind":"theatrical","certification":"12"},
@@ -80,6 +82,7 @@
     {"id":1567265,"date":"2027-01-28","type":"theatrical","kind":"theatrical"},
     {"id":1147572,"date":"2027-02-11","type":"theatrical","kind":"theatrical"},
     {"id":1299329,"date":"2027-02-18","type":"theatrical","kind":"theatrical"},
+    {"id":1559269,"date":"2027-04-01","type":"theatrical","kind":"theatrical"},
     {"id":1397972,"date":"2027-04-08","type":"theatrical","kind":"theatrical"},
     {"id":1154730,"date":"2027-05-20","type":"theatrical","kind":"theatrical"}
   ]

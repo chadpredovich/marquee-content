@@ -26,6 +26,7 @@
     {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","certification":"V","note":"Apple TV"},
     {"id":1213227,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
     {"id":1374686,"date":"2026-12-04","type":"theatrical","kind":"theatrical","certification":"N-7"},
+    {"id":1204680,"date":"2026-12-10","type":"digital","kind":"rent","certification":"N-7","note":"ŽMONĖS Cinema"},
     {"id":1241803,"date":"2026-12-11","type":"theatrical","kind":"theatrical"},
     {"id":1198746,"date":"2026-12-11","type":"theatrical","kind":"theatrical","certification":"N-16"},
     {"id":1613021,"date":"2026-12-11","type":"theatrical","kind":"theatrical","certification":"N-13"},
