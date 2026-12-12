@@ -14,14 +14,13 @@
     {"id":1280405,"date":"2026-11-12","type":"theatrical","kind":"theatrical","certification":"ATP"},
     {"id":1809658,"date":"2026-11-12","type":"limited","kind":"limited","certification":"ATP"},
     {"id":1101383,"date":"2026-11-13","type":"digital","kind":"rent","certification":"ATP","note":"HBO Max"},
-    {"id":1809721,"date":"2026-11-13","type":"theatrical","kind":"theatrical","note":"41° Festival Internacional de cine de Mar del Plata"},
     {"id":1300968,"date":"2026-11-18","type":"theatrical","kind":"theatrical","certification":"+13"},
     {"id":1131943,"date":"2026-11-18","type":"digital","kind":"streaming","certification":"+16","note":"Prime Video"},
     {"id":1286656,"date":"2026-11-19","type":"theatrical","kind":"theatrical","certification":"ATP"},
     {"id":848700,"date":"2026-11-19","type":"limited","kind":"limited","certification":"+13"},
     {"id":1470130,"date":"2026-11-19","type":"theatrical","kind":"theatrical","certification":"+16"},
-    {"id":1221061,"date":"2026-11-19","type":"theatrical","kind":"theatrical","certification":"+16"},
     {"id":1258151,"date":"2026-11-19","type":"theatrical","kind":"theatrical","certification":"ATP"},
+    {"id":1221061,"date":"2026-11-19","type":"theatrical","kind":"theatrical","certification":"+16"},
     {"id":1815076,"date":"2026-11-19","type":"theatrical","kind":"theatrical","certification":"+13"},
     {"id":1226863,"date":"2026-11-20","type":"digital","kind":"rent","certification":"ATP","note":"HBO Max"},
     {"id":1291595,"date":"2026-11-20","type":"digital","kind":"rent","certification":"+16","note":"HBO Max"},
@@ -41,8 +40,8 @@
     {"id":969681,"date":"2026-11-28","type":"digital","kind":"rent","certification":"+13","note":"HBO Max"},
     {"id":1137888,"date":"2026-12-02","type":"digital","kind":"streaming","certification":"ATP","note":"Prime Video"},
     {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"+16"},
-    {"id":1452168,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"+16"},
     {"id":1408207,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"ATP"},
+    {"id":1452168,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"+16"},
     {"id":670,"date":"2026-12-03","type":"theatrical","kind":"rerelease","certification":"+16"},
     {"id":1801852,"date":"2026-12-03","type":"digital","kind":"streaming","certification":"ATP","note":"Apple TV"},
     {"id":1477104,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"ATP"},
@@ -107,6 +106,8 @@
     {"id":1177369,"date":"2027-04-29","type":"theatrical","kind":"theatrical","certification":"ATP"},
     {"id":532652,"date":"2027-05-06","type":"theatrical","kind":"theatrical"},
     {"id":1540936,"date":"2027-05-06","type":"theatrical","kind":"theatrical","certification":"+16"},
-    {"id":1417668,"date":"2027-05-27","type":"theatrical","kind":"theatrical"}
+    {"id":1417668,"date":"2027-05-27","type":"theatrical","kind":"theatrical"},
+    {"id":1458319,"date":"2027-06-10","type":"theatrical","kind":"theatrical","certification":"ATP"},
+    {"id":1303855,"date":"2027-06-10","type":"theatrical","kind":"theatrical","certification":"+16"}
   ]
 }

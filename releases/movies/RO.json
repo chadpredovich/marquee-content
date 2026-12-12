@@ -21,7 +21,6 @@
     {"id":1280115,"date":"2026-11-25","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":1765072,"date":"2026-11-27","type":"theatrical","kind":"theatrical"},
     {"id":1506401,"date":"2026-11-27","type":"digital","kind":"streaming","certification":"15","note":"Netflix"},
-    {"id":1728593,"date":"2026-11-27","type":"theatrical","kind":"theatrical"},
     {"id":1255833,"date":"2026-12-01","type":"digital","kind":"rent","certification":"15","note":"Rent / Buy"},
     {"id":1588626,"date":"2026-12-02","type":"digital","kind":"streaming","certification":"12","note":"Netflix"},
     {"id":1591961,"date":"2026-12-03","type":"digital","kind":"streaming","certification":"12","note":"Netflix"},

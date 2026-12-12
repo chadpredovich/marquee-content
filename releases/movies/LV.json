@@ -32,6 +32,7 @@
     {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","certification":"U","note":"Apple TV"},
     {"id":1198746,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
     {"id":1703624,"date":"2026-12-05","type":"limited","kind":"limited","certification":"U"},
+    {"id":1483678,"date":"2026-12-06","type":"limited","kind":"limited","certification":"U","note":"Re-release for 2026-27 season"},
     {"id":1195803,"date":"2026-12-10","type":"theatrical","kind":"theatrical","certification":"16+"},
     {"id":1378791,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
     {"id":1294189,"date":"2026-12-11","type":"theatrical","kind":"theatrical","certification":"12+"},
