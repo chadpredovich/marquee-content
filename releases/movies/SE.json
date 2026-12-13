@@ -2,8 +2,6 @@
   "schemaVersion": 1,
   "country": "SE",
   "releases": [
-    {"id":1616687,"date":"2026-11-12","type":"digital","kind":"streaming","note":"Netflix"},
-    {"id":1757174,"date":"2026-11-12","type":"digital","kind":"streaming","certification":"15"},
     {"id":1437511,"date":"2026-11-13","type":"theatrical","kind":"theatrical","certification":"11"},
     {"id":1567605,"date":"2026-11-13","type":"theatrical","kind":"theatrical","certification":"11"},
     {"id":1084409,"date":"2026-11-13","type":"theatrical","kind":"theatrical","certification":"15"},
@@ -60,9 +58,9 @@
     {"id":1473784,"date":"2027-02-12","type":"theatrical","kind":"theatrical"},
     {"id":1571521,"date":"2027-02-26","type":"theatrical","kind":"theatrical"},
     {"id":1458914,"date":"2027-03-05","type":"theatrical","kind":"theatrical"},
-    {"id":1147572,"date":"2027-04-02","type":"digital","kind":"rent","certification":"11","note":"Netflix"},
     {"id":1154730,"date":"2027-04-09","type":"theatrical","kind":"theatrical"},
     {"id":532652,"date":"2027-05-06","type":"theatrical","kind":"theatrical"},
-    {"id":1150369,"date":"2027-06-04","type":"theatrical","kind":"theatrical"}
+    {"id":1150369,"date":"2027-06-04","type":"theatrical","kind":"theatrical"},
+    {"id":1458319,"date":"2027-06-11","type":"theatrical","kind":"theatrical"}
   ]
 }

@@ -2,13 +2,6 @@
   "schemaVersion": 1,
   "country": "PT",
   "releases": [
-    {"id":1437511,"date":"2026-11-12","type":"theatrical","kind":"theatrical"},
-    {"id":1765072,"date":"2026-11-12","type":"theatrical","kind":"theatrical"},
-    {"id":1567605,"date":"2026-11-12","type":"theatrical","kind":"theatrical"},
-    {"id":891621,"date":"2026-11-12","type":"theatrical","kind":"theatrical","certification":"M/16"},
-    {"id":1616687,"date":"2026-11-12","type":"digital","kind":"streaming","note":"Netflix"},
-    {"id":1244523,"date":"2026-11-12","type":"theatrical","kind":"theatrical"},
-    {"id":1001405,"date":"2026-11-12","type":"theatrical","kind":"theatrical"},
     {"id":1780407,"date":"2026-11-13","type":"digital","kind":"streaming","certification":"Públicos","note":"Apple TV"},
     {"id":1050981,"date":"2026-11-13","type":"digital","kind":"streaming","certification":"M/16","note":"Apple TV"},
     {"id":1300968,"date":"2026-11-19","type":"theatrical","kind":"theatrical","certification":"M/12"},

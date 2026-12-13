@@ -2,8 +2,6 @@
   "schemaVersion": 1,
   "country": "RO",
   "releases": [
-    {"id":1616687,"date":"2026-11-12","type":"digital","kind":"streaming","note":"Netflix"},
-    {"id":1757174,"date":"2026-11-12","type":"digital","kind":"streaming","certification":"15","note":"Netflix"},
     {"id":1437511,"date":"2026-11-13","type":"theatrical","kind":"theatrical","certification":"15"},
     {"id":1567605,"date":"2026-11-13","type":"theatrical","kind":"theatrical","certification":"AP"},
     {"id":1433367,"date":"2026-11-13","type":"digital","kind":"rent","certification":"15","note":"Rent or Buy"},
