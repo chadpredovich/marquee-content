@@ -2,8 +2,6 @@
   "schemaVersion": 1,
   "country": "NP",
   "releases": [
-    {"id":1286656,"date":"2026-11-13","type":"theatrical","kind":"theatrical"},
-    {"id":1780407,"date":"2026-11-13","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":1384528,"date":"2026-11-20","type":"theatrical","kind":"theatrical"},
     {"id":1280115,"date":"2026-11-25","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":1381071,"date":"2026-11-27","type":"theatrical","kind":"theatrical"},
@@ -20,9 +18,7 @@
     {"id":1145110,"date":"2026-12-24","type":"theatrical","kind":"theatrical"},
     {"id":1260649,"date":"2026-12-25","type":"theatrical","kind":"theatrical"},
     {"id":1370456,"date":"2027-01-08","type":"theatrical","kind":"theatrical"},
-    {"id":1813658,"date":"2027-01-15","type":"theatrical","kind":"theatrical"},
     {"id":1235057,"date":"2027-01-21","type":"theatrical","kind":"theatrical"},
-    {"id":1821836,"date":"2027-02-11","type":"theatrical","kind":"theatrical"},
     {"id":1821822,"date":"2027-04-14","type":"theatrical","kind":"theatrical"}
   ]
 }

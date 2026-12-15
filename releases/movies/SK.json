@@ -2,8 +2,6 @@
   "schemaVersion": 1,
   "country": "SK",
   "releases": [
-    {"id":1780407,"date":"2026-11-13","type":"digital","kind":"streaming","certification":"U","note":"Apple TV"},
-    {"id":1050981,"date":"2026-11-13","type":"digital","kind":"streaming","certification":"15","note":"Apple TV"},
     {"id":2119,"date":"2026-11-16","type":"digital","kind":"streaming","certification":"12","note":"VOYO"},
     {"id":10771,"date":"2026-11-18","type":"digital","kind":"streaming","certification":"12","note":"VOYO"},
     {"id":1280115,"date":"2026-11-25","type":"digital","kind":"streaming","certification":"12","note":"Apple TV"},
@@ -12,6 +10,7 @@
     {"id":1084728,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"7"},
     {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","certification":"U","note":"Apple TV"},
     {"id":1213227,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
+    {"id":947502,"date":"2026-12-12","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":9610,"date":"2026-12-12","type":"digital","kind":"streaming","certification":"15","note":"VOYO"},
     {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1260649,"date":"2026-12-31","type":"theatrical","kind":"theatrical","certification":"7"},

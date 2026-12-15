@@ -2,8 +2,6 @@
   "schemaVersion": 1,
   "country": "AZ",
   "releases": [
-    {"id":1780407,"date":"2026-11-13","type":"digital","kind":"streaming","note":"Apple TV"},
-    {"id":1050981,"date":"2026-11-13","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":1561834,"date":"2026-11-18","type":"theatrical","kind":"theatrical","note":"18+"},
     {"id":1300968,"date":"2026-11-19","type":"theatrical","kind":"theatrical","note":"12+"},
     {"id":1437511,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
