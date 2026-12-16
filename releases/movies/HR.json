@@ -4,9 +4,9 @@
   "releases": [
     {"id":1300968,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
     {"id":1280115,"date":"2026-11-25","type":"digital","kind":"streaming","note":"Apple TV"},
+    {"id":1381273,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
     {"id":1538497,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
     {"id":1400336,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
-    {"id":1381273,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
     {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1452168,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","note":"Apple TV"},

@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "country": "LV",
   "releases": [
-    {"id":31767,"date":"2026-11-15","type":"theatrical","kind":"theatrical","certification":"18+"},
     {"id":1300968,"date":"2026-11-18","type":"theatrical","kind":"theatrical","certification":"12+"},
     {"id":1516724,"date":"2026-11-19","type":"theatrical","kind":"theatrical","certification":"16+"},
     {"id":1016069,"date":"2026-11-20","type":"theatrical","kind":"theatrical","certification":"U"},
@@ -13,8 +12,8 @@
     {"id":1182935,"date":"2026-11-26","type":"theatrical","kind":"theatrical","certification":"16+"},
     {"id":1585239,"date":"2026-11-27","type":"theatrical","kind":"theatrical","certification":"16+"},
     {"id":1299329,"date":"2026-11-27","type":"theatrical","kind":"theatrical","certification":"16+"},
-    {"id":1578318,"date":"2026-11-27","type":"theatrical","kind":"theatrical","certification":"U"},
     {"id":1374686,"date":"2026-11-27","type":"theatrical","kind":"theatrical","certification":"7+"},
+    {"id":1578318,"date":"2026-11-27","type":"theatrical","kind":"theatrical","certification":"U"},
     {"id":1286656,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"12+"},
     {"id":1473148,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1538497,"date":"2026-12-04","type":"theatrical","kind":"theatrical","certification":"7+"},
