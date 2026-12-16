@@ -32,6 +32,7 @@
     {"id":1704200,"date":"2026-11-27","type":"theatrical","kind":"theatrical"},
     {"id":1510775,"date":"2026-11-27","type":"theatrical","kind":"theatrical","certification":"16"},
     {"id":1179380,"date":"2026-11-27","type":"theatrical","kind":"theatrical"},
+    {"id":33799,"date":"2026-11-28","type":"limited","kind":"limited","note":"Puegot French Film Festival"},
     {"id":1043808,"date":"2026-12-01","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1137888,"date":"2026-12-02","type":"digital","kind":"streaming","note":"Prime Video"},
     {"id":1588626,"date":"2026-12-02","type":"digital","kind":"streaming","certification":"12","note":"Netflix"},
@@ -68,6 +69,7 @@
     {"id":1408207,"date":"2027-01-01","type":"theatrical","kind":"theatrical","certification":"12A"},
     {"id":1421903,"date":"2027-01-01","type":"theatrical","kind":"theatrical","certification":"18"},
     {"id":1372443,"date":"2027-01-01","type":"theatrical","kind":"theatrical","certification":"12A"},
+    {"id":1046771,"date":"2027-01-01","type":"theatrical","kind":"theatrical","certification":"15A"},
     {"id":1532610,"date":"2027-01-08","type":"theatrical","kind":"theatrical","certification":"15A"},
     {"id":1666864,"date":"2027-01-08","type":"theatrical","kind":"theatrical","certification":"12A"},
     {"id":1391239,"date":"2027-01-15","type":"theatrical","kind":"theatrical","certification":"15A"},
@@ -98,6 +100,7 @@
     {"id":1266643,"date":"2027-03-26","type":"theatrical","kind":"theatrical"},
     {"id":1147572,"date":"2027-04-02","type":"digital","kind":"rent","note":"Netflix"},
     {"id":1559269,"date":"2027-04-02","type":"theatrical","kind":"theatrical"},
+    {"id":1586876,"date":"2027-04-09","type":"theatrical","kind":"theatrical"},
     {"id":1437882,"date":"2027-04-23","type":"theatrical","kind":"theatrical","certification":"15A"}
   ]
 }

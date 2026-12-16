@@ -26,6 +26,7 @@
     {"id":1213227,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
     {"id":1400357,"date":"2026-12-04","type":"theatrical","kind":"theatrical","certification":"Btl"},
     {"id":1481651,"date":"2026-12-04","type":"theatrical","kind":"theatrical","certification":"11"},
+    {"id":1440171,"date":"2026-12-04","type":"theatrical","kind":"theatrical","certification":"Btl"},
     {"id":1466230,"date":"2026-12-11","type":"theatrical","kind":"theatrical","certification":"Btl"},
     {"id":947502,"date":"2026-12-12","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1003596,"date":"2026-12-16","type":"theatrical","kind":"theatrical","certification":"11"},
