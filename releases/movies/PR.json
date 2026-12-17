@@ -8,8 +8,8 @@
     {"id":1381273,"date":"2026-11-25","type":"limited","kind":"limited","certification":"R"},
     {"id":1538497,"date":"2026-11-25","type":"theatrical","kind":"theatrical","certification":"PG"},
     {"id":1400336,"date":"2026-11-25","type":"theatrical","kind":"theatrical","certification":"PG-13"},
-    {"id":1458300,"date":"2026-11-25","type":"digital","kind":"rent","certification":"R","note":"Netflix"},
     {"id":1461490,"date":"2026-11-25","type":"limited","kind":"limited","certification":"PG"},
+    {"id":1458300,"date":"2026-11-25","type":"digital","kind":"rent","certification":"R","note":"Netflix"},
     {"id":1088548,"date":"2026-11-25","type":"limited","kind":"limited","certification":"R","note":"Fine Arts"},
     {"id":1480665,"date":"2026-11-27","type":"digital","kind":"streaming","certification":"R","note":"Netflix"},
     {"id":1585239,"date":"2026-12-03","type":"limited","kind":"limited","certification":"R","note":"Fine Arts"},
@@ -18,12 +18,11 @@
     {"id":1801852,"date":"2026-12-03","type":"digital","kind":"streaming","certification":"G","note":"Apple TV"},
     {"id":1198746,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1129104,"date":"2026-12-10","type":"limited","kind":"limited","certification":"PG-13"},
-    {"id":1736705,"date":"2026-12-10","type":"limited","kind":"limited","certification":"NR","note":"Fine Arts"},
     {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical","certification":"PG-13"},
     {"id":940009,"date":"2026-12-18","type":"digital","kind":"rent","certification":"PG","note":"Netflix"},
     {"id":1457866,"date":"2026-12-23","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1421903,"date":"2026-12-24","type":"theatrical","kind":"theatrical","certification":"R"},
     {"id":1532610,"date":"2027-01-08","type":"digital","kind":"streaming","note":"Netflix"},
-    {"id":1147572,"date":"2027-04-02","type":"digital","kind":"streaming","note":"Netflix"}
+    {"id":1147572,"date":"2027-04-02","type":"digital","kind":"streaming","certification":"PG","note":"Netflix"}
   ]
 }

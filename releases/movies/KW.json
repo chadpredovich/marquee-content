@@ -3,11 +3,10 @@
   "country": "KW",
   "releases": [
     {"id":1300968,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
-    {"id":1765072,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
     {"id":1286656,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
+    {"id":1765072,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
     {"id":1562642,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
     {"id":1533928,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
-    {"id":1501135,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
     {"id":1322273,"date":"2026-11-20","type":"theatrical","kind":"theatrical"},
     {"id":1280115,"date":"2026-11-25","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":1381273,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},

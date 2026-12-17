@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "country": "SK",
   "releases": [
-    {"id":2119,"date":"2026-11-16","type":"digital","kind":"streaming","certification":"12","note":"VOYO"},
     {"id":10771,"date":"2026-11-18","type":"digital","kind":"streaming","certification":"12","note":"VOYO"},
     {"id":1280115,"date":"2026-11-25","type":"digital","kind":"streaming","certification":"12","note":"Apple TV"},
     {"id":9602,"date":"2026-11-25","type":"digital","kind":"streaming","certification":"12","note":"VOYO"},

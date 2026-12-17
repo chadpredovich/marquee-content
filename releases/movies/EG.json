@@ -10,6 +10,7 @@
     {"id":1702665,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"},
+    {"id":1312187,"date":"2027-01-06","type":"theatrical","kind":"theatrical","note":"Nationwide Release"},
     {"id":1598798,"date":"2027-03-09","type":"theatrical","kind":"theatrical"}
   ]
 }

@@ -3,12 +3,11 @@
   "country": "QA",
   "releases": [
     {"id":1300968,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
-    {"id":1765072,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
     {"id":1286656,"date":"2026-11-19","type":"theatrical","kind":"theatrical","note":"15+"},
+    {"id":1765072,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
     {"id":1505644,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
     {"id":1533928,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
     {"id":1127861,"date":"2026-11-19","type":"theatrical","kind":"theatrical","note":"PG"},
-    {"id":1501135,"date":"2026-11-19","type":"theatrical","kind":"theatrical","note":"PG"},
     {"id":1384528,"date":"2026-11-20","type":"theatrical","kind":"theatrical"},
     {"id":1322273,"date":"2026-11-20","type":"theatrical","kind":"theatrical"},
     {"id":1540824,"date":"2026-11-20","type":"theatrical","kind":"theatrical"},
@@ -24,16 +23,17 @@
     {"id":1654912,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
     {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":1213227,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
+    {"id":1824565,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"15+"},
     {"id":1198746,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"PG15"},
     {"id":1503283,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
-    {"id":1824565,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"15+"},
     {"id":1820399,"date":"2026-12-10","type":"limited","kind":"limited"},
-    {"id":1049082,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"PG"},
     {"id":1572116,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"PG"},
-    {"id":1432706,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"18+"},
     {"id":1426968,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"18+"},
+    {"id":1049082,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"PG"},
+    {"id":1432706,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"18+"},
     {"id":1648189,"date":"2026-12-11","type":"theatrical","kind":"theatrical"},
     {"id":1003596,"date":"2026-12-16","type":"theatrical","kind":"theatrical"},
-    {"id":1260649,"date":"2026-12-24","type":"theatrical","kind":"theatrical"}
+    {"id":1260649,"date":"2026-12-24","type":"theatrical","kind":"theatrical"},
+    {"id":1312187,"date":"2027-01-14","type":"theatrical","kind":"theatrical","note":"Nationwide Release"}
   ]
 }
