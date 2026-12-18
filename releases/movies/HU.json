@@ -3,8 +3,8 @@
   "country": "HU",
   "releases": [
     {"id":1300968,"date":"2026-11-19","type":"theatrical","kind":"theatrical","certification":"16"},
-    {"id":1437511,"date":"2026-11-19","type":"theatrical","kind":"theatrical","certification":"16"},
     {"id":656908,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
+    {"id":1437511,"date":"2026-11-19","type":"theatrical","kind":"theatrical","certification":"16"},
     {"id":1426957,"date":"2026-11-19","type":"theatrical","kind":"theatrical","certification":"12"},
     {"id":1280115,"date":"2026-11-25","type":"digital","kind":"streaming","certification":"12","note":"Apple TV"},
     {"id":1538497,"date":"2026-11-26","type":"theatrical","kind":"theatrical","certification":"6"},
@@ -22,8 +22,12 @@
     {"id":1003596,"date":"2026-12-17","type":"theatrical","kind":"theatrical"},
     {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1421903,"date":"2026-12-31","type":"theatrical","kind":"theatrical","certification":"16"},
+    {"id":621304,"date":"2027-01-14","type":"theatrical","kind":"theatrical"},
+    {"id":1520592,"date":"2027-01-21","type":"theatrical","kind":"theatrical"},
+    {"id":1517333,"date":"2027-02-25","type":"theatrical","kind":"theatrical"},
     {"id":1154730,"date":"2027-03-04","type":"theatrical","kind":"theatrical"},
     {"id":1288438,"date":"2027-03-25","type":"theatrical","kind":"theatrical"},
-    {"id":1397972,"date":"2027-04-08","type":"theatrical","kind":"theatrical"}
+    {"id":1397972,"date":"2027-04-08","type":"theatrical","kind":"theatrical"},
+    {"id":1458319,"date":"2027-06-10","type":"theatrical","kind":"theatrical"}
   ]
 }
