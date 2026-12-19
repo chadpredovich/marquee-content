@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "country": "CA",
   "releases": [
-    {"id":1473148,"date":"2026-11-18","type":"digital","kind":"streaming","note":"Netflix "},
     {"id":1300968,"date":"2026-11-20","type":"theatrical","kind":"theatrical","certification":"PG"},
     {"id":1381273,"date":"2026-11-20","type":"theatrical","kind":"theatrical","certification":"14A"},
     {"id":848700,"date":"2026-11-20","type":"theatrical","kind":"theatrical"},
@@ -26,6 +25,7 @@
     {"id":1476614,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
     {"id":1299329,"date":"2026-12-04","type":"theatrical","kind":"theatrical","certification":"18A"},
     {"id":1595210,"date":"2026-12-05","type":"limited","kind":"limited","note":"Whistler Film Festival"},
+    {"id":1069200,"date":"2026-12-06","type":"limited","kind":"limited","note":"Calgary Arab Film Festival"},
     {"id":1176962,"date":"2026-12-11","type":"theatrical","kind":"theatrical"},
     {"id":1649403,"date":"2026-12-11","type":"theatrical","kind":"theatrical"},
     {"id":1820399,"date":"2026-12-11","type":"limited","kind":"limited"},
@@ -46,6 +46,7 @@
     {"id":1492198,"date":"2027-01-08","type":"theatrical","kind":"theatrical"},
     {"id":1154730,"date":"2027-01-08","type":"theatrical","kind":"theatrical"},
     {"id":1440769,"date":"2027-01-15","type":"theatrical","kind":"theatrical","certification":"R"},
+    {"id":701244,"date":"2027-01-15","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1520592,"date":"2027-01-15","type":"theatrical","kind":"theatrical"},
     {"id":1473784,"date":"2027-01-15","type":"theatrical","kind":"theatrical"},
     {"id":822653,"date":"2027-01-16","type":"limited","kind":"limited","note":"Japanese w/ e.s.t."},
@@ -65,11 +66,14 @@
     {"id":1553200,"date":"2027-02-21","type":"limited","kind":"limited"},
     {"id":1566920,"date":"2027-03-26","type":"limited","kind":"limited"},
     {"id":1288438,"date":"2027-03-26","type":"theatrical","kind":"theatrical"},
+    {"id":1076902,"date":"2027-03-26","type":"theatrical","kind":"theatrical","note":"Sphère Films"},
     {"id":1560399,"date":"2027-04-08","type":"theatrical","kind":"theatrical"},
     {"id":1586876,"date":"2027-04-09","type":"theatrical","kind":"theatrical"},
     {"id":1397972,"date":"2027-04-09","type":"theatrical","kind":"theatrical"},
     {"id":1718699,"date":"2027-04-16","type":"theatrical","kind":"theatrical"},
     {"id":1306322,"date":"2027-04-23","type":"theatrical","kind":"theatrical"},
-    {"id":1540936,"date":"2027-05-07","type":"theatrical","kind":"theatrical"}
+    {"id":1540936,"date":"2027-05-07","type":"theatrical","kind":"theatrical"},
+    {"id":1724922,"date":"2027-05-13","type":"theatrical","kind":"theatrical"},
+    {"id":1566945,"date":"2027-05-22","type":"theatrical","kind":"theatrical","certification":"PG"}
   ]
 }

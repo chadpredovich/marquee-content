@@ -2,10 +2,9 @@
   "schemaVersion": 1,
   "country": "CO",
   "releases": [
-    {"id":1300968,"date":"2026-11-18","type":"theatrical","kind":"theatrical"},
     {"id":848700,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
-    {"id":1232569,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
     {"id":1477104,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
+    {"id":1232569,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
     {"id":1280115,"date":"2026-11-24","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":656908,"date":"2026-11-26","type":"theatrical","kind":"theatrical","note":"A12"},
     {"id":1538497,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},

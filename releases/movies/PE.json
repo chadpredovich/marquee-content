@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "country": "PE",
   "releases": [
-    {"id":1300968,"date":"2026-11-18","type":"theatrical","kind":"theatrical","note":"M14"},
     {"id":1286656,"date":"2026-11-19","type":"theatrical","kind":"theatrical","note":"M14"},
     {"id":1477104,"date":"2026-11-19","type":"theatrical","kind":"theatrical","note":"APT"},
     {"id":1427833,"date":"2026-11-19","type":"theatrical","kind":"theatrical","note":"A"},
@@ -14,8 +13,8 @@
     {"id":1765072,"date":"2026-12-03","type":"theatrical","kind":"theatrical","note":"M14"},
     {"id":1408207,"date":"2026-12-03","type":"theatrical","kind":"theatrical","note":"M14"},
     {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical","note":"M14"},
-    {"id":1500890,"date":"2026-12-03","type":"theatrical","kind":"theatrical","note":"M14"},
     {"id":1801852,"date":"2026-12-03","type":"digital","kind":"streaming","note":"Apple TV"},
+    {"id":1500890,"date":"2026-12-03","type":"theatrical","kind":"theatrical","note":"M14"},
     {"id":1726079,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1562642,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"M14"},
     {"id":1379486,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
