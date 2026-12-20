@@ -34,11 +34,11 @@
     {"id":1452168,"date":"2027-01-08","type":"theatrical","kind":"theatrical"},
     {"id":1476614,"date":"2027-01-08","type":"theatrical","kind":"theatrical"},
     {"id":1074074,"date":"2027-01-08","type":"theatrical","kind":"theatrical"},
-    {"id":1532610,"date":"2027-01-15","type":"theatrical","kind":"theatrical","certification":"K-12"},
     {"id":1440769,"date":"2027-01-15","type":"theatrical","kind":"theatrical"},
+    {"id":1532610,"date":"2027-01-15","type":"theatrical","kind":"theatrical","certification":"K-12"},
     {"id":621304,"date":"2027-01-15","type":"theatrical","kind":"theatrical"},
-    {"id":1336166,"date":"2027-01-15","type":"theatrical","kind":"theatrical"},
     {"id":1520592,"date":"2027-01-15","type":"theatrical","kind":"theatrical"},
+    {"id":1336166,"date":"2027-01-15","type":"theatrical","kind":"theatrical"},
     {"id":1401459,"date":"2027-01-22","type":"theatrical","kind":"theatrical","certification":"K-12"},
     {"id":1391239,"date":"2027-01-22","type":"theatrical","kind":"theatrical","certification":"K-12"},
     {"id":1404684,"date":"2027-01-22","type":"theatrical","kind":"theatrical","certification":"K-7"},
@@ -47,6 +47,7 @@
     {"id":1425859,"date":"2027-02-05","type":"theatrical","kind":"theatrical"},
     {"id":1147572,"date":"2027-02-12","type":"theatrical","kind":"theatrical"},
     {"id":1397972,"date":"2027-04-09","type":"theatrical","kind":"theatrical"},
-    {"id":1150369,"date":"2027-06-04","type":"theatrical","kind":"theatrical"}
+    {"id":1150369,"date":"2027-06-04","type":"theatrical","kind":"theatrical"},
+    {"id":911916,"date":"2027-06-18","type":"theatrical","kind":"theatrical"}
   ]
 }

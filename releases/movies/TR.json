@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "country": "TR",
   "releases": [
-    {"id":1561834,"date":"2026-11-19","type":"digital","kind":"streaming","certification":"16+","note":"Prime Video"},
     {"id":1300968,"date":"2026-11-20","type":"theatrical","kind":"theatrical","certification":"13+"},
     {"id":1286656,"date":"2026-11-20","type":"theatrical","kind":"theatrical","certification":"13+"},
     {"id":1562642,"date":"2026-11-20","type":"theatrical","kind":"theatrical","certification":"13+"},
@@ -38,8 +37,8 @@
     {"id":1213227,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
     {"id":1584720,"date":"2026-12-11","type":"digital","kind":"streaming","certification":"13+","note":"Disney+"},
     {"id":1623160,"date":"2026-12-11","type":"digital","kind":"streaming","certification":"18+","note":"Netflix"},
-    {"id":1515392,"date":"2026-12-11","type":"digital","kind":"streaming","certification":"13+","note":"Netflix"},
     {"id":693134,"date":"2026-12-11","type":"theatrical","kind":"rerelease","certification":"13+","note":"Re-release"},
+    {"id":1515392,"date":"2026-12-11","type":"digital","kind":"streaming","certification":"13+","note":"Netflix"},
     {"id":438631,"date":"2026-12-11","type":"theatrical","kind":"rerelease","certification":"13+","note":"Re-release"},
     {"id":1288059,"date":"2026-12-11","type":"theatrical","kind":"theatrical","certification":"18+"},
     {"id":1195518,"date":"2026-12-11","type":"theatrical","kind":"theatrical","certification":"16+"},
@@ -49,7 +48,8 @@
     {"id":1417487,"date":"2026-12-17","type":"digital","kind":"streaming","certification":"16+","note":"Netflix"},
     {"id":1003596,"date":"2026-12-18","type":"theatrical","kind":"theatrical","certification":"13+"},
     {"id":1170608,"date":"2026-12-18","type":"theatrical","kind":"theatrical","certification":"13+"},
-    {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"},
+    {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","certification":"10+","note":"Netflix"},
+    {"id":1619544,"date":"2026-12-18","type":"digital","kind":"streaming","certification":"16+","note":"Netflix"},
     {"id":1655419,"date":"2026-12-18","type":"theatrical","kind":"theatrical"},
     {"id":1457866,"date":"2026-12-23","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1437696,"date":"2026-12-25","type":"digital","kind":"streaming","note":"MUBI"},
@@ -104,11 +104,11 @@
     {"id":1177369,"date":"2027-04-30","type":"theatrical","kind":"theatrical"},
     {"id":1540936,"date":"2027-05-07","type":"theatrical","kind":"theatrical"},
     {"id":1437882,"date":"2027-05-07","type":"theatrical","kind":"theatrical"},
-    {"id":1109469,"date":"2027-05-07","type":"theatrical","kind":"theatrical"},
     {"id":1138528,"date":"2027-05-21","type":"theatrical","kind":"theatrical"},
     {"id":1417668,"date":"2027-05-28","type":"theatrical","kind":"theatrical"},
     {"id":1150369,"date":"2027-06-04","type":"theatrical","kind":"theatrical"},
     {"id":1458319,"date":"2027-06-11","type":"theatrical","kind":"theatrical"},
-    {"id":1303855,"date":"2027-06-11","type":"theatrical","kind":"theatrical"}
+    {"id":1303855,"date":"2027-06-11","type":"theatrical","kind":"theatrical"},
+    {"id":911916,"date":"2027-06-18","type":"theatrical","kind":"theatrical"}
   ]
 }

@@ -2,9 +2,6 @@
   "schemaVersion": 1,
   "country": "AZ",
   "releases": [
-    {"id":1300968,"date":"2026-11-19","type":"theatrical","kind":"theatrical","note":"12+"},
-    {"id":1765072,"date":"2026-11-19","type":"theatrical","kind":"theatrical","note":"18+"},
-    {"id":1437511,"date":"2026-11-19","type":"theatrical","kind":"theatrical"},
     {"id":1608012,"date":"2026-11-20","type":"theatrical","kind":"theatrical","note":"with Azerbaijani subtitles"},
     {"id":1400336,"date":"2026-11-25","type":"theatrical","kind":"theatrical"},
     {"id":1280115,"date":"2026-11-25","type":"digital","kind":"streaming","note":"Apple TV"},
@@ -17,7 +14,7 @@
     {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":1213227,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
     {"id":1096831,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
-    {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical","note":"16+"},
+    {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical"},
     {"id":1661859,"date":"2026-12-17","type":"theatrical","kind":"theatrical","note":"6+"},
     {"id":1391239,"date":"2026-12-23","type":"theatrical","kind":"theatrical","note":"18+"},
     {"id":1260649,"date":"2026-12-30","type":"theatrical","kind":"theatrical","note":"12+"},

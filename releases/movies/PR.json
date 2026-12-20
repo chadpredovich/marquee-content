@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "country": "PR",
   "releases": [
-    {"id":1300968,"date":"2026-11-19","type":"theatrical","kind":"theatrical","certification":"PG-13"},
     {"id":1611767,"date":"2026-11-23","type":"digital","kind":"streaming","certification":"PG-13","note":"Prime Video"},
     {"id":1280115,"date":"2026-11-24","type":"digital","kind":"streaming","certification":"PG-13","note":"Apple TV"},
     {"id":1381273,"date":"2026-11-25","type":"limited","kind":"limited","certification":"R"},
