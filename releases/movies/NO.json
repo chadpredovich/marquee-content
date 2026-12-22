@@ -4,10 +4,9 @@
   "releases": [
     {"id":1280115,"date":"2026-11-25","type":"digital","kind":"streaming","certification":"12","note":"Apple TV"},
     {"id":1381273,"date":"2026-11-27","type":"theatrical","kind":"theatrical"},
-    {"id":1480665,"date":"2026-11-27","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1514026,"date":"2026-11-27","type":"theatrical","kind":"theatrical","certification":"15"},
+    {"id":1480665,"date":"2026-11-27","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1469342,"date":"2026-11-27","type":"theatrical","kind":"theatrical","certification":"15"},
-    {"id":1444559,"date":"2026-12-01","type":"limited","kind":"limited","certification":"18"},
     {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","certification":"A","note":"Apple TV"},
     {"id":1213227,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
     {"id":1003596,"date":"2026-12-16","type":"theatrical","kind":"theatrical","certification":"12"},
