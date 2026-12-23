@@ -42,6 +42,7 @@
     {"id":1408207,"date":"2026-12-09","type":"theatrical","kind":"theatrical"},
     {"id":1198746,"date":"2026-12-09","type":"theatrical","kind":"theatrical","certification":"PG"},
     {"id":1241624,"date":"2026-12-09","type":"theatrical","kind":"theatrical","certification":"R-13"},
+    {"id":1866444,"date":"2026-12-09","type":"theatrical","kind":"theatrical","certification":"PG"},
     {"id":1625106,"date":"2026-12-10","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1623160,"date":"2026-12-11","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1515392,"date":"2026-12-11","type":"digital","kind":"streaming","note":"Netflix"},
@@ -53,7 +54,6 @@
     {"id":1559982,"date":"2026-12-16","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1780021,"date":"2026-12-16","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1831555,"date":"2026-12-16","type":"digital","kind":"streaming","note":"Netflix"},
-    {"id":1858877,"date":"2026-12-16","type":"theatrical","kind":"theatrical","certification":"R-16"},
     {"id":1272405,"date":"2026-12-17","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1619544,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"},
@@ -61,6 +61,7 @@
     {"id":744,"date":"2026-12-22","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1284046,"date":"2026-12-22","type":"digital","kind":"rent","note":"HBO Max"},
     {"id":1457866,"date":"2026-12-23","type":"digital","kind":"streaming","note":"Netflix"},
+    {"id":1724161,"date":"2026-12-25","type":"theatrical","kind":"theatrical","certification":"PG","note":"Metro Manila Film Festival "},
     {"id":1795645,"date":"2026-12-25","type":"theatrical","kind":"theatrical","certification":"PG","note":"Metro Manila Film Festival "},
     {"id":1727619,"date":"2026-12-25","type":"theatrical","kind":"theatrical","note":"Metro Manila Film Festival "},
     {"id":453405,"date":"2027-01-01","type":"digital","kind":"streaming","note":"HBO Max"},
@@ -88,6 +89,7 @@
     {"id":1401586,"date":"2027-03-17","type":"theatrical","kind":"theatrical"},
     {"id":1466228,"date":"2027-03-17","type":"theatrical","kind":"theatrical"},
     {"id":1288438,"date":"2027-04-03","type":"theatrical","kind":"theatrical"},
-    {"id":1718699,"date":"2027-04-14","type":"theatrical","kind":"theatrical"}
+    {"id":1718699,"date":"2027-04-14","type":"theatrical","kind":"theatrical"},
+    {"id":1177369,"date":"2027-04-28","type":"theatrical","kind":"theatrical"}
   ]
 }

@@ -25,8 +25,8 @@
     {"id":1260649,"date":"2026-12-24","type":"theatrical","kind":"theatrical"},
     {"id":1300926,"date":"2026-12-24","type":"theatrical","kind":"theatrical"},
     {"id":1567605,"date":"2026-12-29","type":"digital","kind":"rent"},
-    {"id":1492198,"date":"2027-01-07","type":"theatrical","kind":"theatrical","note":"Nationwide"},
-    {"id":1312187,"date":"2027-01-14","type":"theatrical","kind":"theatrical","note":"Nationwide Release"},
+    {"id":1492198,"date":"2027-01-07","type":"theatrical","kind":"theatrical"},
+    {"id":1312187,"date":"2027-01-14","type":"theatrical","kind":"theatrical"},
     {"id":920167,"date":"2027-01-21","type":"theatrical","kind":"theatrical"}
   ]
 }
