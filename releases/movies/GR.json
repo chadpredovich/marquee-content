@@ -2,13 +2,14 @@
   "schemaVersion": 1,
   "country": "GR",
   "releases": [
-    {"id":1457866,"date":"2026-11-25","type":"theatrical","kind":"theatrical"},
+    {"id":1457866,"date":"2026-11-25","type":"limited","kind":"limited","note":"IMAX"},
     {"id":1280115,"date":"2026-11-25","type":"digital","kind":"streaming","certification":"K12","note":"Apple TV"},
     {"id":1538497,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
     {"id":1400336,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
     {"id":1379486,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
     {"id":848700,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
     {"id":1396368,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
+    {"id":975324,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
     {"id":1269325,"date":"2026-11-27","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1839282,"date":"2026-12-02","type":"limited","kind":"limited","note":"29th Olympia International Film Festival for Children and Young People"},
     {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"K18"},
@@ -19,8 +20,8 @@
     {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","certification":"K","note":"Apple TV"},
     {"id":1213227,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
     {"id":1408207,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
-    {"id":1140521,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
     {"id":1299329,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
+    {"id":1140521,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
     {"id":1553969,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
     {"id":1198746,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
     {"id":1318864,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
@@ -28,8 +29,10 @@
     {"id":947502,"date":"2026-12-13","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1003596,"date":"2026-12-16","type":"theatrical","kind":"theatrical","certification":"K12"},
     {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical"},
+    {"id":1563588,"date":"2026-12-17","type":"theatrical","kind":"theatrical"},
     {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1145110,"date":"2026-12-24","type":"theatrical","kind":"theatrical"},
+    {"id":1550931,"date":"2027-01-28","type":"theatrical","kind":"theatrical"},
     {"id":1401586,"date":"2027-03-18","type":"theatrical","kind":"theatrical"}
   ]
 }

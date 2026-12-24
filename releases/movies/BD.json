@@ -2,9 +2,10 @@
   "schemaVersion": 1,
   "country": "BD",
   "releases": [
+    {"id":1838389,"date":"2026-12-10","type":"digital","kind":"streaming"},
     {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical"},
     {"id":1003596,"date":"2026-12-18","type":"theatrical","kind":"theatrical"},
-    {"id":1786648,"date":"2027-03-10","type":"theatrical","kind":"theatrical"},
+    {"id":949397,"date":"2027-03-10","type":"theatrical","kind":"theatrical"},
     {"id":911916,"date":"2027-06-16","type":"theatrical","kind":"theatrical"}
   ]
 }
