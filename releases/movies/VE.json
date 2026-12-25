@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "country": "VE",
   "releases": [
-    {"id":1280115,"date":"2026-11-24","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":969681,"date":"2026-11-28","type":"digital","kind":"rent","note":"HBO Max"},
     {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1801852,"date":"2026-12-03","type":"digital","kind":"streaming","note":"Apple TV"},
@@ -14,6 +13,7 @@
     {"id":1532610,"date":"2027-01-08","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1480503,"date":"2027-02-18","type":"theatrical","kind":"theatrical"},
     {"id":1497464,"date":"2027-03-04","type":"theatrical","kind":"theatrical"},
-    {"id":1297467,"date":"2027-03-11","type":"theatrical","kind":"theatrical"}
+    {"id":1297467,"date":"2027-03-11","type":"theatrical","kind":"theatrical"},
+    {"id":1433125,"date":"2027-03-18","type":"theatrical","kind":"theatrical"}
   ]
 }

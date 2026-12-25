@@ -21,6 +21,7 @@
     {"id":1170608,"date":"2026-12-16","type":"theatrical","kind":"theatrical","certification":"12"},
     {"id":1668499,"date":"2026-12-16","type":"limited","kind":"limited","note":"Lausanne (Cinéma Bellevaux)"},
     {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"},
+    {"id":1457866,"date":"2026-12-23","type":"digital","kind":"rent","note":"Netflix"},
     {"id":1430077,"date":"2026-12-23","type":"theatrical","kind":"theatrical","certification":"16"},
     {"id":1145110,"date":"2026-12-24","type":"theatrical","kind":"theatrical"},
     {"id":1300926,"date":"2026-12-25","type":"theatrical","kind":"theatrical","certification":"6"},

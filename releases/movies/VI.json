@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "country": "VI",
   "releases": [
-    {"id":1280115,"date":"2026-11-24","type":"digital","kind":"streaming","certification":"PG-13","note":"Apple TV"},
     {"id":1480665,"date":"2026-11-27","type":"digital","kind":"streaming","certification":"R","note":"Netflix"},
     {"id":1801852,"date":"2026-12-03","type":"digital","kind":"streaming","certification":"G","note":"Apple TV"},
     {"id":1147572,"date":"2027-04-02","type":"digital","kind":"streaming","certification":"PG","note":"Netflix"}
