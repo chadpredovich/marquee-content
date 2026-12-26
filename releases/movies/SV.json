@@ -4,7 +4,6 @@
   "releases": [
     {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1801852,"date":"2026-12-03","type":"digital","kind":"streaming","note":"Apple TV"},
-    {"id":1880641,"date":"2026-12-03","type":"limited","kind":"limited","note":"https://www.elsalvador.com/entretenimiento/escena/proyeccion-cortometrajes-escine-cartelera/1307163/2026/ "},
     {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical"},
     {"id":1421903,"date":"2027-01-07","type":"theatrical","kind":"theatrical"},
     {"id":1532610,"date":"2027-01-08","type":"digital","kind":"streaming","note":"Netflix"},

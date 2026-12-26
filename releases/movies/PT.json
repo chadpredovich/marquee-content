@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "country": "PT",
   "releases": [
-    {"id":1280115,"date":"2026-11-25","type":"digital","kind":"streaming","certification":"M/12","note":"Apple TV"},
     {"id":1457866,"date":"2026-11-26","type":"limited","kind":"limited","note":"IMAX"},
     {"id":1538497,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
     {"id":1785084,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
@@ -15,7 +14,6 @@
     {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","certification":"Públicos","note":"Apple TV"},
     {"id":1213227,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
     {"id":1455670,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
-    {"id":947502,"date":"2026-12-12","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1389765,"date":"2026-12-14","type":"digital","kind":"streaming"},
     {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical","certification":"M/12"},
     {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"},
@@ -29,11 +27,13 @@
     {"id":1276521,"date":"2027-01-14","type":"theatrical","kind":"theatrical"},
     {"id":920167,"date":"2027-01-28","type":"theatrical","kind":"theatrical"},
     {"id":1147572,"date":"2027-02-12","type":"theatrical","kind":"theatrical"},
+    {"id":1512207,"date":"2027-02-18","type":"theatrical","kind":"theatrical"},
     {"id":1021848,"date":"2027-02-25","type":"theatrical","kind":"theatrical"},
     {"id":1472813,"date":"2027-03-18","type":"theatrical","kind":"theatrical"},
     {"id":1634572,"date":"2027-03-25","type":"theatrical","kind":"theatrical"},
     {"id":1620313,"date":"2027-04-15","type":"theatrical","kind":"theatrical"},
     {"id":1016069,"date":"2027-05-06","type":"theatrical","kind":"theatrical"},
+    {"id":1447885,"date":"2027-05-20","type":"theatrical","kind":"theatrical"},
     {"id":1425487,"date":"2027-06-03","type":"theatrical","kind":"theatrical"},
     {"id":911916,"date":"2027-06-17","type":"theatrical","kind":"theatrical"}
   ]

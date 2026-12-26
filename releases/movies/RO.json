@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "country": "RO",
   "releases": [
-    {"id":1280115,"date":"2026-11-25","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":1765072,"date":"2026-11-27","type":"theatrical","kind":"theatrical","certification":"15"},
     {"id":1506401,"date":"2026-11-27","type":"digital","kind":"streaming","certification":"15","note":"Netflix"},
     {"id":1255833,"date":"2026-12-01","type":"digital","kind":"rent","certification":"15","note":"Rent / Buy"},
@@ -18,7 +17,6 @@
     {"id":1283515,"date":"2026-12-07","type":"digital","kind":"rent","certification":"15","note":"Rent / Buy"},
     {"id":1400940,"date":"2026-12-08","type":"digital","kind":"rent","certification":"15","note":"Rent/Buy"},
     {"id":1515392,"date":"2026-12-11","type":"digital","kind":"streaming","certification":"12","note":"Netflix"},
-    {"id":947502,"date":"2026-12-12","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1153576,"date":"2026-12-15","type":"digital","kind":"rent","certification":"12","note":"Rent/Buy"},
     {"id":1227877,"date":"2026-12-15","type":"digital","kind":"streaming","certification":"15","note":"Rent/Buy"},
     {"id":1003596,"date":"2026-12-18","type":"theatrical","kind":"theatrical","certification":"AP"},
@@ -37,6 +35,7 @@
     {"id":1145110,"date":"2026-12-24","type":"theatrical","kind":"theatrical"},
     {"id":1204680,"date":"2026-12-24","type":"digital","kind":"rent","certification":"12","note":"Rent / Buy"},
     {"id":1377237,"date":"2026-12-24","type":"digital","kind":"rent","certification":"15","note":"Rent / Buy"},
+    {"id":1400837,"date":"2026-12-25","type":"digital","kind":"rent","certification":"15","note":"Rent / Buy"},
     {"id":1421903,"date":"2027-01-01","type":"theatrical","kind":"theatrical"},
     {"id":1571521,"date":"2027-01-01","type":"theatrical","kind":"theatrical"},
     {"id":1381273,"date":"2027-01-08","type":"theatrical","kind":"theatrical"},
