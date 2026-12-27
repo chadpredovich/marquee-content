@@ -7,8 +7,12 @@
     {"id":1078446,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
     {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":1744003,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
+    {"id":1562642,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
+    {"id":1753884,"date":"2026-12-11","type":"theatrical","kind":"theatrical"},
     {"id":1003596,"date":"2026-12-18","type":"theatrical","kind":"theatrical"},
     {"id":1170608,"date":"2026-12-18","type":"theatrical","kind":"theatrical"},
-    {"id":1457866,"date":"2026-12-23","type":"digital","kind":"streaming","note":"Netflix"}
+    {"id":1457866,"date":"2026-12-23","type":"digital","kind":"streaming","note":"Netflix"},
+    {"id":1300926,"date":"2026-12-23","type":"theatrical","kind":"theatrical"},
+    {"id":1260649,"date":"2026-12-24","type":"theatrical","kind":"theatrical"}
   ]
 }

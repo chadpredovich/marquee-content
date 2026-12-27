@@ -2,9 +2,6 @@
   "schemaVersion": 1,
   "country": "DK",
   "releases": [
-    {"id":891621,"date":"2026-11-26","type":"theatrical","kind":"theatrical"},
-    {"id":1685905,"date":"2026-11-26","type":"theatrical","kind":"theatrical","certification":"15"},
-    {"id":1772644,"date":"2026-11-26","type":"theatrical","kind":"theatrical","certification":"NR"},
     {"id":1301248,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"15"},
     {"id":1514026,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
@@ -29,6 +26,7 @@
     {"id":1831407,"date":"2027-03-18","type":"theatrical","kind":"theatrical"},
     {"id":1437981,"date":"2027-04-08","type":"theatrical","kind":"theatrical"},
     {"id":1762643,"date":"2027-04-15","type":"theatrical","kind":"theatrical"},
-    {"id":1154730,"date":"2027-05-05","type":"theatrical","kind":"theatrical"}
+    {"id":1154730,"date":"2027-05-05","type":"theatrical","kind":"theatrical"},
+    {"id":1692590,"date":"2027-05-14","type":"theatrical","kind":"theatrical","certification":"15"}
   ]
 }
