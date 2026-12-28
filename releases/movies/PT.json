@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "country": "PT",
   "releases": [
-    {"id":1269325,"date":"2026-11-27","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1483678,"date":"2026-12-01","type":"limited","kind":"limited","certification":"Públicos","note":"Re-release for 2026-27 season"},
     {"id":1702761,"date":"2026-12-01","type":"limited","kind":"limited","certification":"Públicos"},
     {"id":1286656,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
@@ -21,6 +20,7 @@
     {"id":1532610,"date":"2026-12-31","type":"theatrical","kind":"theatrical"},
     {"id":1421903,"date":"2027-01-07","type":"theatrical","kind":"theatrical"},
     {"id":1176962,"date":"2027-01-07","type":"theatrical","kind":"theatrical"},
+    {"id":1548931,"date":"2027-01-07","type":"theatrical","kind":"theatrical"},
     {"id":1381273,"date":"2027-01-14","type":"theatrical","kind":"theatrical"},
     {"id":1276521,"date":"2027-01-14","type":"theatrical","kind":"theatrical"},
     {"id":920167,"date":"2027-01-28","type":"theatrical","kind":"theatrical"},

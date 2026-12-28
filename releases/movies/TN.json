@@ -3,6 +3,7 @@
   "country": "TN",
   "releases": [
     {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","note":"Apple TV"},
+    {"id":1881003,"date":"2026-12-05","type":"theatrical","kind":"theatrical"},
     {"id":1312187,"date":"2027-01-13","type":"theatrical","kind":"theatrical"}
   ]
 }

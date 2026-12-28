@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "country": "AT",
   "releases": [
-    {"id":1655419,"date":"2026-11-27","type":"theatrical","kind":"theatrical"},
     {"id":1765072,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1301248,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"16"},
@@ -15,8 +14,10 @@
     {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical"},
     {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":10997,"date":"2026-12-18","type":"theatrical","kind":"theatrical","note":"Filmgarten (Re-release)"},
+    {"id":1550622,"date":"2026-12-18","type":"theatrical","kind":"theatrical"},
     {"id":1145110,"date":"2026-12-24","type":"theatrical","kind":"theatrical"},
     {"id":1470039,"date":"2026-12-24","type":"theatrical","kind":"theatrical"},
+    {"id":1616861,"date":"2026-12-25","type":"theatrical","kind":"theatrical"},
     {"id":1013822,"date":"2027-01-01","type":"theatrical","kind":"theatrical"},
     {"id":1421903,"date":"2027-01-07","type":"theatrical","kind":"theatrical"},
     {"id":1728590,"date":"2027-01-15","type":"theatrical","kind":"theatrical"},

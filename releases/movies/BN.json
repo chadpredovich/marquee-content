@@ -3,6 +3,7 @@
   "country": "BN",
   "releases": [
     {"id":1480276,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
+    {"id":1805974,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1841593,"date":"2026-12-09","type":"theatrical","kind":"theatrical"},
     {"id":1003596,"date":"2026-12-17","type":"theatrical","kind":"theatrical"},
     {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical"}

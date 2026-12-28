@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "country": "CH",
   "releases": [
-    {"id":1269325,"date":"2026-11-27","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1452168,"date":"2026-12-02","type":"theatrical","kind":"theatrical"},
     {"id":1765072,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1301248,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
@@ -28,6 +27,7 @@
     {"id":1288438,"date":"2027-03-24","type":"theatrical","kind":"theatrical"},
     {"id":1397972,"date":"2027-04-07","type":"theatrical","kind":"theatrical"},
     {"id":1718699,"date":"2027-04-14","type":"theatrical","kind":"theatrical"},
+    {"id":1542704,"date":"2027-05-05","type":"theatrical","kind":"theatrical"},
     {"id":1458319,"date":"2027-06-09","type":"theatrical","kind":"theatrical"}
   ]
 }
