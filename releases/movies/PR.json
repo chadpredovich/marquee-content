@@ -11,11 +11,13 @@
     {"id":1736705,"date":"2026-12-10","type":"limited","kind":"limited","certification":"NR","note":"Fine Arts"},
     {"id":1003596,"date":"2026-12-17","type":"theatrical","kind":"theatrical","certification":"PG-13"},
     {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical","certification":"PG-13"},
-    {"id":1379537,"date":"2026-12-17","type":"limited","kind":"limited","certification":"R","note":"Fine Arts"},
     {"id":1452168,"date":"2026-12-17","type":"limited","kind":"limited","certification":"R","note":"Fine Arts"},
+    {"id":1379537,"date":"2026-12-17","type":"limited","kind":"limited","certification":"R","note":"Fine Arts"},
     {"id":940009,"date":"2026-12-18","type":"digital","kind":"rent","certification":"PG","note":"Netflix"},
     {"id":1457866,"date":"2026-12-23","type":"digital","kind":"rent","note":"Netflix"},
     {"id":1421903,"date":"2026-12-24","type":"theatrical","kind":"theatrical","certification":"R"},
+    {"id":1391239,"date":"2026-12-24","type":"limited","kind":"limited","certification":"R"},
+    {"id":1372443,"date":"2026-12-24","type":"theatrical","kind":"theatrical","certification":"PG-13"},
     {"id":1532610,"date":"2027-01-08","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1147572,"date":"2027-04-02","type":"digital","kind":"streaming","certification":"PG","note":"Netflix"}
   ]
