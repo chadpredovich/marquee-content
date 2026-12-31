@@ -3,6 +3,7 @@
   "country": "MA",
   "releases": [
     {"id":1702665,"date":"2026-12-02","type":"theatrical","kind":"theatrical"},
+    {"id":1816496,"date":"2026-12-02","type":"theatrical","kind":"theatrical"},
     {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","note":"Apple TV"}
   ]
 }

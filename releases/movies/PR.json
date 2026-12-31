@@ -9,6 +9,7 @@
     {"id":1198746,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1129104,"date":"2026-12-10","type":"limited","kind":"limited","certification":"PG-13"},
     {"id":1736705,"date":"2026-12-10","type":"limited","kind":"limited","certification":"NR","note":"Fine Arts"},
+    {"id":1858573,"date":"2026-12-12","type":"theatrical","kind":"theatrical","certification":"PG-13","note":"2nd screening of Cine Mas Corto"},
     {"id":1003596,"date":"2026-12-17","type":"theatrical","kind":"theatrical","certification":"PG-13"},
     {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical","certification":"PG-13"},
     {"id":1452168,"date":"2026-12-17","type":"limited","kind":"limited","certification":"R","note":"Fine Arts"},

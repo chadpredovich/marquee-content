@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "country": "NG",
   "releases": [
-    {"id":1860352,"date":"2026-12-04","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1078446,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
+    {"id":1860352,"date":"2026-12-04","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":1744003,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
     {"id":1859794,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},

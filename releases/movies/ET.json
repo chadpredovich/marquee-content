@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "country": "ET",
   "releases": [
-    {"id":1888999,"date":"2026-12-25","type":"theatrical","kind":"theatrical"}
+    {"id":1888999,"date":"2026-12-25","type":"theatrical","kind":"theatrical"},
+    {"id":1889013,"date":"2026-12-25","type":"theatrical","kind":"theatrical"}
   ]
 }
