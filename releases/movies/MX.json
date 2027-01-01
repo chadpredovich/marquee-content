@@ -9,7 +9,6 @@
     {"id":1379486,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"C"},
     {"id":1452168,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"B-15"},
     {"id":1333141,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
-    {"id":1801852,"date":"2026-12-03","type":"digital","kind":"streaming","certification":"A","note":"Apple TV"},
     {"id":1233094,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"C"},
     {"id":1245398,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"B"},
     {"id":1519780,"date":"2026-12-04","type":"digital","kind":"streaming","certification":"A","note":"Disney+"},
@@ -57,8 +56,8 @@
     {"id":1384758,"date":"2027-02-04","type":"theatrical","kind":"theatrical","certification":"A"},
     {"id":1425859,"date":"2027-02-04","type":"theatrical","kind":"theatrical","certification":"B-15"},
     {"id":1124006,"date":"2027-02-04","type":"theatrical","kind":"theatrical"},
-    {"id":1408207,"date":"2027-02-11","type":"theatrical","kind":"theatrical","certification":"B"},
     {"id":1476614,"date":"2027-02-11","type":"theatrical","kind":"theatrical","certification":"B"},
+    {"id":1408207,"date":"2027-02-11","type":"theatrical","kind":"theatrical","certification":"B"},
     {"id":1147572,"date":"2027-02-11","type":"theatrical","kind":"theatrical","certification":"A"},
     {"id":1372443,"date":"2027-02-18","type":"theatrical","kind":"theatrical","certification":"B"},
     {"id":1084409,"date":"2027-02-18","type":"theatrical","kind":"theatrical"},
@@ -67,13 +66,14 @@
     {"id":1537546,"date":"2027-02-25","type":"theatrical","kind":"theatrical"},
     {"id":1497464,"date":"2027-03-04","type":"theatrical","kind":"theatrical","certification":"A"},
     {"id":1297467,"date":"2027-03-11","type":"theatrical","kind":"theatrical","certification":"C"},
+    {"id":1487395,"date":"2027-03-11","type":"theatrical","kind":"theatrical"},
     {"id":1747292,"date":"2027-03-12","type":"limited","kind":"limited","certification":"C","note":"Estreno nacional en el Festival Internacional de Cine en Guadalajara (FICG)."},
-    {"id":1860912,"date":"2027-03-13","type":"theatrical","kind":"theatrical"},
     {"id":1860973,"date":"2027-03-13","type":"theatrical","kind":"theatrical"},
+    {"id":1860912,"date":"2027-03-13","type":"theatrical","kind":"theatrical"},
     {"id":1401586,"date":"2027-03-18","type":"theatrical","kind":"theatrical"},
     {"id":1074074,"date":"2027-03-18","type":"theatrical","kind":"theatrical","certification":"B"},
-    {"id":1829392,"date":"2027-03-18","type":"theatrical","kind":"theatrical"},
     {"id":1860925,"date":"2027-03-18","type":"theatrical","kind":"theatrical"},
+    {"id":1829392,"date":"2027-03-18","type":"theatrical","kind":"theatrical"},
     {"id":1566920,"date":"2027-03-25","type":"limited","kind":"limited"},
     {"id":1559269,"date":"2027-04-01","type":"theatrical","kind":"theatrical"},
     {"id":1147572,"date":"2027-04-02","type":"digital","kind":"rent","certification":"A","note":"Netflix"},
@@ -84,6 +84,7 @@
     {"id":1084728,"date":"2027-04-29","type":"theatrical","kind":"theatrical"},
     {"id":1120556,"date":"2027-04-29","type":"theatrical","kind":"theatrical"},
     {"id":1540936,"date":"2027-05-06","type":"theatrical","kind":"theatrical"},
-    {"id":1150369,"date":"2027-06-03","type":"theatrical","kind":"theatrical"}
+    {"id":1150369,"date":"2027-06-03","type":"theatrical","kind":"theatrical"},
+    {"id":421892,"date":"2027-06-30","type":"theatrical","kind":"theatrical","certification":"A"}
   ]
 }

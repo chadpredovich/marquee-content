@@ -3,17 +3,17 @@
   "country": "AR",
   "releases": [
     {"id":1137888,"date":"2026-12-02","type":"digital","kind":"streaming","certification":"ATP","note":"Prime Video"},
-    {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"+16"},
     {"id":670,"date":"2026-12-03","type":"theatrical","kind":"rerelease","certification":"+16"},
+    {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"+16"},
     {"id":1408207,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"ATP"},
     {"id":1379486,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"+16"},
     {"id":1452168,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"+16"},
     {"id":1477104,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"ATP"},
-    {"id":1801852,"date":"2026-12-03","type":"digital","kind":"streaming","certification":"ATP","note":"Apple TV"},
     {"id":23446,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"ATP","note":"Reestreno"},
     {"id":1858632,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"ATP"},
     {"id":1826140,"date":"2026-12-03","type":"limited","kind":"limited","certification":"ATP"},
     {"id":1058424,"date":"2026-12-04","type":"digital","kind":"rent","certification":"+13","note":"MUBI"},
+    {"id":1819915,"date":"2026-12-06","type":"limited","kind":"limited"},
     {"id":1562642,"date":"2026-12-10","type":"theatrical","kind":"theatrical","certification":"+13"},
     {"id":693134,"date":"2026-12-10","type":"theatrical","kind":"rerelease"},
     {"id":438631,"date":"2026-12-10","type":"theatrical","kind":"rerelease"},
@@ -26,6 +26,7 @@
     {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical","certification":"+13"},
     {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","certification":"ATP","note":"Netflix"},
     {"id":1423191,"date":"2026-12-18","type":"digital","kind":"rent","certification":"+16","note":"in HBO Max"},
+    {"id":936075,"date":"2026-12-18","type":"digital","kind":"rent","note":"HBO Max"},
     {"id":1619544,"date":"2026-12-18","type":"digital","kind":"streaming","certification":"+16","note":"Netflix"},
     {"id":1886433,"date":"2026-12-21","type":"theatrical","kind":"theatrical"},
     {"id":1881460,"date":"2026-12-21","type":"theatrical","kind":"theatrical"},
@@ -79,6 +80,7 @@
     {"id":1417668,"date":"2027-05-27","type":"theatrical","kind":"theatrical"},
     {"id":1458319,"date":"2027-06-10","type":"theatrical","kind":"theatrical","certification":"ATP"},
     {"id":1303855,"date":"2027-06-10","type":"theatrical","kind":"theatrical","certification":"+16"},
-    {"id":911916,"date":"2027-06-17","type":"theatrical","kind":"theatrical"}
+    {"id":911916,"date":"2027-06-17","type":"theatrical","kind":"theatrical"},
+    {"id":421892,"date":"2027-06-30","type":"theatrical","kind":"theatrical","certification":"ATP"}
   ]
 }

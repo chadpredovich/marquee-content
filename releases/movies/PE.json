@@ -6,7 +6,6 @@
     {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical","note":"M14"},
     {"id":1408207,"date":"2026-12-03","type":"theatrical","kind":"theatrical","note":"M14"},
     {"id":1500890,"date":"2026-12-03","type":"theatrical","kind":"theatrical","note":"M14"},
-    {"id":1801852,"date":"2026-12-03","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":1726079,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1562642,"date":"2026-12-10","type":"theatrical","kind":"theatrical","note":"M14"},
     {"id":1379486,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
@@ -33,6 +32,7 @@
     {"id":1297467,"date":"2027-03-11","type":"theatrical","kind":"theatrical"},
     {"id":1566920,"date":"2027-03-25","type":"limited","kind":"limited"},
     {"id":1266643,"date":"2027-04-01","type":"theatrical","kind":"theatrical"},
-    {"id":1147572,"date":"2027-04-02","type":"digital","kind":"rent","note":"Netflix"}
+    {"id":1147572,"date":"2027-04-02","type":"digital","kind":"rent","note":"Netflix"},
+    {"id":421892,"date":"2027-06-30","type":"theatrical","kind":"theatrical"}
   ]
 }

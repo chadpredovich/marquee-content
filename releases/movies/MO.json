@@ -3,7 +3,6 @@
   "country": "MO",
   "releases": [
     {"id":1480276,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
-    {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","certification":"A","note":"Apple TV"},
     {"id":1280790,"date":"2026-12-25","type":"theatrical","kind":"theatrical"}
   ]
 }

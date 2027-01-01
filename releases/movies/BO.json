@@ -3,7 +3,6 @@
   "country": "BO",
   "releases": [
     {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
-    {"id":1801852,"date":"2026-12-03","type":"digital","kind":"streaming","note":"Apple TV"},
     {"id":1858632,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1379486,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
     {"id":1319522,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
@@ -17,6 +16,7 @@
     {"id":1340208,"date":"2027-02-11","type":"theatrical","kind":"theatrical"},
     {"id":1480503,"date":"2027-02-18","type":"theatrical","kind":"theatrical"},
     {"id":1297467,"date":"2027-03-11","type":"theatrical","kind":"theatrical"},
-    {"id":1266643,"date":"2027-04-01","type":"theatrical","kind":"theatrical"}
+    {"id":1266643,"date":"2027-04-01","type":"theatrical","kind":"theatrical"},
+    {"id":421892,"date":"2027-06-30","type":"theatrical","kind":"theatrical"}
   ]
 }

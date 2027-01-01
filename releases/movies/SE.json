@@ -7,8 +7,9 @@
     {"id":1078446,"date":"2026-12-04","type":"theatrical","kind":"theatrical","certification":"15"},
     {"id":1400357,"date":"2026-12-04","type":"theatrical","kind":"theatrical","certification":"Btl"},
     {"id":1213227,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
-    {"id":1801852,"date":"2026-12-04","type":"digital","kind":"streaming","certification":"Btl","note":"Apple TV"},
     {"id":1481651,"date":"2026-12-04","type":"theatrical","kind":"theatrical","certification":"11"},
+    {"id":1502173,"date":"2026-12-04","type":"theatrical","kind":"theatrical","certification":"7"},
+    {"id":1870252,"date":"2026-12-07","type":"theatrical","kind":"theatrical","certification":"NR"},
     {"id":1858182,"date":"2026-12-10","type":"limited","kind":"limited","note":"Sergel Cinema, Stockholm"},
     {"id":1466230,"date":"2026-12-11","type":"theatrical","kind":"theatrical","certification":"Btl"},
     {"id":1602389,"date":"2026-12-15","type":"theatrical","kind":"theatrical"},
@@ -23,6 +24,7 @@
     {"id":1437696,"date":"2026-12-25","type":"theatrical","kind":"theatrical","certification":"7"},
     {"id":1421967,"date":"2026-12-25","type":"theatrical","kind":"theatrical","certification":"11"},
     {"id":1530151,"date":"2026-12-25","type":"theatrical","kind":"theatrical","certification":"Btl"},
+    {"id":1562642,"date":"2026-12-26","type":"digital","kind":"streaming","certification":"11"},
     {"id":1421903,"date":"2027-01-08","type":"theatrical","kind":"theatrical","certification":"15"},
     {"id":1452168,"date":"2027-01-08","type":"theatrical","kind":"theatrical","certification":"11"},
     {"id":1182935,"date":"2027-01-08","type":"theatrical","kind":"theatrical"},
@@ -31,6 +33,7 @@
     {"id":621304,"date":"2027-01-15","type":"theatrical","kind":"theatrical"},
     {"id":701244,"date":"2027-01-15","type":"digital","kind":"streaming","certification":"15"},
     {"id":1235057,"date":"2027-01-21","type":"limited","kind":"limited"},
+    {"id":1520592,"date":"2027-01-22","type":"theatrical","kind":"theatrical","certification":"15"},
     {"id":1585239,"date":"2027-01-29","type":"theatrical","kind":"theatrical","certification":"11"},
     {"id":1299329,"date":"2027-01-29","type":"theatrical","kind":"theatrical","certification":"15"},
     {"id":920167,"date":"2027-01-29","type":"theatrical","kind":"theatrical"},
@@ -53,6 +56,7 @@
     {"id":532652,"date":"2027-05-06","type":"theatrical","kind":"theatrical"},
     {"id":1458319,"date":"2027-05-20","type":"theatrical","kind":"theatrical"},
     {"id":1150369,"date":"2027-06-04","type":"theatrical","kind":"theatrical"},
-    {"id":911916,"date":"2027-06-18","type":"theatrical","kind":"theatrical"}
+    {"id":911916,"date":"2027-06-18","type":"theatrical","kind":"theatrical"},
+    {"id":421892,"date":"2027-06-30","type":"theatrical","kind":"theatrical","certification":"7"}
   ]
 }
