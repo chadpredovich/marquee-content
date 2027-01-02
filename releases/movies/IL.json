@@ -15,13 +15,12 @@
     {"id":1427833,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"All"},
     {"id":1649403,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1226699,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
-    {"id":1001111,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"All"},
     {"id":1379537,"date":"2026-12-04","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1519780,"date":"2026-12-04","type":"digital","kind":"streaming","note":"Disney+"},
     {"id":693134,"date":"2026-12-08","type":"limited","kind":"rerelease","certification":"12","note":"Re-release"},
     {"id":438631,"date":"2026-12-08","type":"limited","kind":"rerelease","certification":"All","note":"Re-Relese "},
-    {"id":1625106,"date":"2026-12-10","type":"digital","kind":"streaming","certification":"16","note":"Netflix"},
     {"id":1124142,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
+    {"id":1625106,"date":"2026-12-10","type":"digital","kind":"streaming","certification":"16","note":"Netflix"},
     {"id":1584720,"date":"2026-12-11","type":"digital","kind":"streaming","note":"Disney+"},
     {"id":1515392,"date":"2026-12-11","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1153576,"date":"2026-12-14","type":"digital","kind":"rent","certification":"All","note":"iTunes / Apple TV"},
@@ -44,7 +43,6 @@
     {"id":1401459,"date":"2026-12-31","type":"theatrical","kind":"theatrical","certification":"12"},
     {"id":1285895,"date":"2026-12-31","type":"theatrical","kind":"theatrical"},
     {"id":1421990,"date":"2026-12-31","type":"theatrical","kind":"rerelease"},
-    {"id":1086247,"date":"2026-12-31","type":"theatrical","kind":"theatrical","certification":"14"},
     {"id":1421903,"date":"2027-01-07","type":"theatrical","kind":"theatrical","certification":"16"},
     {"id":1400837,"date":"2027-01-07","type":"digital","kind":"rent","certification":"16","note":"iTunes / Apple TV"},
     {"id":1391239,"date":"2027-01-07","type":"theatrical","kind":"theatrical","certification":"All"},
@@ -85,6 +83,7 @@
     {"id":1397972,"date":"2027-04-08","type":"theatrical","kind":"theatrical"},
     {"id":1718699,"date":"2027-04-15","type":"theatrical","kind":"theatrical"},
     {"id":1177369,"date":"2027-04-29","type":"theatrical","kind":"theatrical"},
-    {"id":1417668,"date":"2027-05-27","type":"theatrical","kind":"theatrical"}
+    {"id":1417668,"date":"2027-05-27","type":"theatrical","kind":"theatrical"},
+    {"id":421892,"date":"2027-07-01","type":"theatrical","kind":"theatrical"}
   ]
 }

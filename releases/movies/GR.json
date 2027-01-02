@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "country": "GR",
   "releases": [
-    {"id":1839282,"date":"2026-12-02","type":"limited","kind":"limited","note":"29th Olympia International Film Festival for Children and Young People"},
     {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"K18"},
     {"id":1452168,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1176962,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
@@ -14,14 +13,13 @@
     {"id":1299329,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
     {"id":1140521,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
     {"id":1553969,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
-    {"id":1318864,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
     {"id":1198746,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
+    {"id":1318864,"date":"2026-12-10","type":"theatrical","kind":"theatrical"},
     {"id":1739805,"date":"2026-12-14","type":"limited","kind":"limited"},
     {"id":1003596,"date":"2026-12-16","type":"theatrical","kind":"theatrical","certification":"K12"},
     {"id":1170608,"date":"2026-12-17","type":"theatrical","kind":"theatrical"},
     {"id":1563588,"date":"2026-12-17","type":"theatrical","kind":"theatrical"},
     {"id":940009,"date":"2026-12-18","type":"digital","kind":"streaming","note":"Netflix"},
-    {"id":1277016,"date":"2026-12-18","type":"theatrical","kind":"theatrical"},
     {"id":1145110,"date":"2026-12-24","type":"theatrical","kind":"theatrical"},
     {"id":1154730,"date":"2026-12-24","type":"theatrical","kind":"theatrical"},
     {"id":1739805,"date":"2026-12-24","type":"theatrical","kind":"theatrical"},
@@ -29,7 +27,6 @@
     {"id":1260649,"date":"2026-12-31","type":"theatrical","kind":"theatrical"},
     {"id":1300926,"date":"2026-12-31","type":"theatrical","kind":"theatrical"},
     {"id":1421903,"date":"2027-01-07","type":"theatrical","kind":"theatrical","certification":"K18"},
-    {"id":1788008,"date":"2027-02-11","type":"theatrical","kind":"theatrical"},
     {"id":1401586,"date":"2027-03-18","type":"theatrical","kind":"theatrical"}
   ]
 }

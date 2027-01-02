@@ -3,8 +3,8 @@
   "country": "DK",
   "releases": [
     {"id":1301248,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
-    {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"15"},
     {"id":1514026,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
+    {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"15"},
     {"id":1452168,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1213227,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},
     {"id":1389765,"date":"2026-12-15","type":"digital","kind":"streaming","certification":"11"},
@@ -20,7 +20,6 @@
     {"id":1511780,"date":"2027-02-04","type":"theatrical","kind":"theatrical"},
     {"id":848700,"date":"2027-02-11","type":"theatrical","kind":"theatrical"},
     {"id":1841121,"date":"2027-02-11","type":"theatrical","kind":"theatrical"},
-    {"id":1520077,"date":"2027-02-25","type":"theatrical","kind":"theatrical"},
     {"id":1421967,"date":"2027-03-11","type":"theatrical","kind":"theatrical"},
     {"id":1437696,"date":"2027-03-18","type":"theatrical","kind":"theatrical"},
     {"id":1831407,"date":"2027-03-18","type":"theatrical","kind":"theatrical"},

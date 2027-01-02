@@ -2,10 +2,9 @@
   "schemaVersion": 1,
   "country": "HU",
   "releases": [
-    {"id":1588626,"date":"2026-12-02","type":"digital","kind":"streaming","note":"Netflix"},
     {"id":1375441,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
-    {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"18"},
     {"id":1514026,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"18"},
+    {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"18"},
     {"id":1452168,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"12"},
     {"id":1708035,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"12"},
     {"id":1213227,"date":"2026-12-04","type":"theatrical","kind":"theatrical"},

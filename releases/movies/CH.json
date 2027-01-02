@@ -2,7 +2,6 @@
   "schemaVersion": 1,
   "country": "CH",
   "releases": [
-    {"id":1452168,"date":"2026-12-02","type":"theatrical","kind":"theatrical"},
     {"id":1765072,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1301248,"date":"2026-12-03","type":"theatrical","kind":"theatrical"},
     {"id":1078446,"date":"2026-12-03","type":"theatrical","kind":"theatrical","certification":"16"},
@@ -22,7 +21,6 @@
     {"id":1364629,"date":"2027-01-27","type":"theatrical","kind":"theatrical"},
     {"id":1195803,"date":"2027-02-11","type":"theatrical","kind":"theatrical"},
     {"id":1655419,"date":"2027-03-04","type":"theatrical","kind":"theatrical","note":"CH-DE"},
-    {"id":1076902,"date":"2027-03-10","type":"theatrical","kind":"theatrical","note":"DCM Distribution"},
     {"id":458896,"date":"2027-03-18","type":"theatrical","kind":"theatrical"},
     {"id":1288438,"date":"2027-03-24","type":"theatrical","kind":"theatrical"},
     {"id":1397972,"date":"2027-04-07","type":"theatrical","kind":"theatrical"},
